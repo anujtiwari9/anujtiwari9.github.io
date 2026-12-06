@@ -196,26 +196,19 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .c-mail-sub { font-size: 16px; color: #F1E3DA; }
 .g .c-mail-sub a { color: inherit; text-decoration: none; }
 
-.c-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-block: 72px; }
+.c-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-block: 72px; }
 .c-card { background: #fff; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
 .c-card-art { position: relative; height: 170px; overflow: hidden; background: var(--g-sand-card); }
 .c-art-map .g-dots { inset: 0; color: rgba(122, 31, 46, .22); background-size: 12px 12px; }
 .c-art-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .c-art-stripes { background: var(--g-burgundy); }
 .c-art-stripes span { position: absolute; inset: -20%; color: rgba(239, 217, 184, .5); background-image: repeating-linear-gradient(135deg, currentColor 0 10px, transparent 10px 26px); -webkit-mask-image: radial-gradient(circle at 70% 60%, #000 0 30%, transparent 62%); mask-image: radial-gradient(circle at 70% 60%, #000 0 30%, transparent 62%); }
-.c-art-rings { background: var(--g-sand); color: var(--g-burgundy); }
-.c-art-rings .g-ring { left: 50%; top: 50%; transform: translate(-50%, -50%); }
-.c-art-rings .g-ring:nth-child(1) { width: 60px; background: var(--g-burgundy); }
-.c-art-rings .g-ring:nth-child(2) { width: 140px; }
-.c-art-rings .g-ring:nth-child(3) { width: 240px; border-style: dashed; }
 .c-card-body { padding: 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1; }
 .c-card-body .h-label { font-size: 12px; }
 .c-card h2 { font-size: 22px; font-weight: 600; letter-spacing: -.015em; overflow-wrap: anywhere; }
 .g .c-card h2 a { text-decoration: none; }
 .c-card p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--g-muted); }
 .c-card .h-pill { margin-top: auto; }
-.c-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600; }
-.g .c-links a { text-decoration: none; }
 
 .c-band { position: relative; background: var(--g-band); color: var(--g-page); overflow: hidden; }
 .c-band-in { position: relative; padding-block: 72px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }

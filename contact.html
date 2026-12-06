@@ -54,24 +54,9 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
       <a class="h-pill" href="mailto:{{ p.email }}">Send an email <span aria-hidden="true">›</span></a>
     </div>
   </article>
-  <article class="c-card">
-    <div class="c-card-art c-art-rings" aria-hidden="true"><span class="g-ring"></span><span class="g-ring"></span><span class="g-ring"></span></div>
-    <div class="c-card-body">
-      <span class="h-label">Profiles</span>
-      <h2>Elsewhere online</h2>
-      <ul class="c-links">
-        {% if p.links.google_scholar != "" %}<li><a href="{{ p.links.google_scholar }}">Google Scholar</a></li>{% endif %}
-        {% if p.links.linkedin != "" %}<li><a href="{{ p.links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>{% endif %}
-        {% if p.links.github != "" %}<li><a href="{{ p.links.github }}">GitHub</a></li>{% endif %}
-        {% if p.links.orcid != "" %}<li><a href="{{ p.links.orcid }}">ORCID</a></li>{% endif %}
-        <li><a href="{{ p.links.old_site }}">Previous lab site (Google Sites)</a></li>
-      </ul>
-    </div>
-  </article>
 </section>
 
 <section class="c-band">
-  {% include g-pixels.html tone="band" seed=5 %}
   <div class="g-in c-band-in">
     <span class="g-stripes c-band-stripes" aria-hidden="true"></span>
     <p class="c-band-text">{{ p.lab_name }}<br><span>{{ p.department }}, {{ p.institute }}, {{ p.address }}</span></p>
