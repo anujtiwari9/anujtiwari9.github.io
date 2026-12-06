@@ -1,0 +1,16 @@
+{% assign p = site.data.profile %}
+<footer class="g-in g-footer">
+  <div>
+    <b>{{ p.name }}</b> · {{ p.department }}<br>{{ p.institute }}, {{ p.address }}
+    <span class="g-footer-links">
+      {%- if p.links.google_scholar != "" %}<a href="{{ p.links.google_scholar }}">Google Scholar</a>{% endif %}
+      {%- if p.links.linkedin != "" %}<a href="{{ p.links.linkedin }}">LinkedIn</a>{% endif %}
+      {%- if p.links.github != "" %}<a href="{{ p.links.github }}">GitHub</a>{% endif %}
+      {%- if p.links.orcid != "" %}<a href="{{ p.links.orcid }}">ORCID</a>{% endif %}
+    </span>
+  </div>
+  <div class="g-footer-right">
+    <span><a href="mailto:{{ p.email }}">{{ p.email }}</a><br>{{ p.office }} · {{ p.phone }}</span>
+    <img src="{{ '/assets/img/iitm-crest.png' | relative_url }}" alt="IIT Madras" width="48" height="48" loading="lazy">
+  </div>
+</footer>

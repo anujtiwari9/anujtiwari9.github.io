@@ -70,31 +70,38 @@ Open `_data/publications.yml`. Find the right section (preprints, journal, confe
 Put `**` around your name so it appears in bold. The `themes` line lists the paper under that research theme on the Research page.
 
 ### Add a team member
-Open `_data/team.yml`, find the right group (for example "Ph.D. students"), and paste inside its `members:` list:
+Open `_data/team.yml`, find the right group (for example "Ph.D. students"), and paste inside its `members:` list. Every person has the same six lines; leave any you don't have as `""`:
 ```yaml
     - name: "New Student"
-      topic: "Their research topic"
+      short_bio: "Ph.D. scholar researching <topic>."
+      bio: ""
+      photo: ""
+      linkedin: ""
       years: "2026–"
 ```
-To add a **photo**: upload a square-ish photo (about 400 × 400 pixels) to `assets/img/team/`, for example `new-student.jpg`, then add a line:
-```yaml
-    - name: "New Student"
-      topic: "Their research topic"
-      years: "2026–"
-      photo: "/assets/img/team/new-student.jpg"
-```
-Without a `photo:` line the site shows their initials.
+- `short_bio` is shown on the card; `bio` holds a longer biography for later use.
+- For a **photo**, upload a portrait (about 800 × 1000 pixels) to `assets/img/team/` first, then set `photo: "/assets/img/team/new-student.jpg"`. Without one the card shows their initials.
+- `linkedin` takes the full profile URL; when empty, the LinkedIn button is hidden.
 
 ### Move a student to Alumni
-Cut the whole block (from `- name:` to its last line) and paste it under the `Alumni` group. Change `years` to the final range, for example `"2022–26"`.
+Cut the whole block (from `- name:` to its last line) and paste it under the `Alumni` group. Change `short_bio` to the degree and thesis topic, and `years` to the final range:
+```yaml
+      short_bio: "M.Tech. · Coverage control of multi-UAV networks"
+      years: "2024–26"
+```
+The member and alumni counts on the People page update by themselves.
 
 ### Add a new group (for example "Postdoctoral researchers")
 At the right place in `_data/team.yml`:
 ```yaml
 - group: "Postdoctoral researchers"
+  short: "Postdoc"        # label on the jump buttons at the top of the People page
   members:
     - name: "Dr. Name"
-      topic: "Topic"
+      short_bio: "Postdoctoral researcher working on <topic>."
+      bio: ""
+      photo: ""
+      linkedin: ""
       years: "2026–"
 ```
 

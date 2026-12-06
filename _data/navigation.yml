@@ -1,17 +1,10 @@
-# Menu items, in order. To add a page: create the page, then add a line here.
+# Menu links, in order. To add a page: create the page, then add a line here.
+# "Join us" and "Contact us" are the two buttons on the right; they are set in _includes/header.html.
 - title: Research
   url: /research/
-- title: In the lab
-  url: /lab/
 - title: Publications
   url: /publications/
 - title: People
   url: /people/
-- title: Teaching & Service
+- title: Teaching
   url: /teaching/
-- title: Join us
-  url: /join/
-- title: CV
-  url: /cv/
-- title: Contact
-  url: /contact/

@@ -14,22 +14,26 @@ phone: "+91 44 2257 4659"
 office: "MES 102"
 
 # Optional: put a photo at assets/img/profile.jpg and set photo to "/assets/img/profile.jpg"
-photo: ""
+photo: "/assets/img/AnujPic_2023_v1.jpeg"
 
 # Fill in any of these URLs; empty ones are hidden automatically.
 links:
   google_scholar: ""
-  linkedin: ""
+  linkedin: "https://in.linkedin.com/in/anuj-tiwari96"
   github: ""
   orcid: ""
   old_site: "https://sites.google.com/view/anujtiwariuw/home"
 
-# Short biography shown on the home page (plain text or simple HTML).
+# One-line summary (same field as on team members).
+short_bio: "Assistant Professor of Mechanical Engineering at IIT Madras, leading the Distributed Intelligence & Robotics Lab."
+
+# Full biography shown on the People page (plain text or simple HTML).
 bio: >-
-  I am an Assistant Professor in the Department of Mechanical Engineering at IIT Madras,
-  where I lead the Distributed Intelligence &amp; Robotics (DIRo) Lab. My group develops
-  control and learning methods for networks of robots, with a focus on contact-rich
-  manipulation, cooperative handling of objects, and multi-robot coordination for
-  autonomous warehouses. I received my Ph.D. in Mechanical Engineering from the University
-  of Washington, Seattle, and worked at the Boeing Advanced Research Center and Mitsubishi
-  Electric Research Laboratories before joining IIT Madras in 2023.
+  Dr Anuj K. Tiwari is an Assistant Professor in the Department of Mechanical Engineering at
+  IIT Madras, where he holds the Chandramouli P Early Career Chair and leads the Distributed
+  Intelligence &amp; Robotics Lab. His research focuses on decentralised multi-agent autonomy,
+  vision-based robot learning for manipulation, safe reinforcement learning and the control of
+  legged robots. He received his Ph.D. in Mechanical Engineering from the University of
+  Washington, Seattle, and held research positions at the Boeing Advanced Research Center and
+  Mitsubishi Electric Research Laboratories before joining IIT Madras in 2023. He is a recipient
+  of the ANRF PM Early Career Research Grant (2025–28).

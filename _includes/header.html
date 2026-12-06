@@ -1,0 +1,21 @@
+<header class="g-header{% if page.layout != 'g' %} g-header-line{% endif %}">
+  <div class="g-in g-bar">
+    <a class="g-brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/logo-full.png' | relative_url }}" alt="{{ site.data.profile.lab_short }}, {{ site.data.profile.lab_name }}, IIT Madras" width="169" height="38">
+    </a>
+    <button class="nav-toggle g-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <div id="site-nav" class="g-menu">
+      <nav aria-label="Main">
+        <ul class="g-links">
+          {% for item in site.data.navigation %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+      <div class="g-actions">
+        <a class="g-btn g-btn-primary" href="{{ '/join/' | relative_url }}">Join us</a>
+        <a class="g-btn g-btn-line" href="{{ '/contact/' | relative_url }}">Contact us</a>
+      </div>
+    </div>
+  </div>
+</header>
