@@ -19,6 +19,7 @@
     - name: "Shivansh Agarwal"
       topic: "I am pursuing my M.S. in Mechanical Engineering at IIT Madras, where I work at the Distributed Intelligence and Robotics (DIRo) Lab. My research focuses on developing ways for a group of drones to work together, move in desired formations, and reach their destinations without relying on a single central controller. I use mathematics and computer simulations to understand how these drones can coordinate with one another reliably and efficiently. I am particularly interested in autonomous robots, swarm robotics, and developing intelligent robotic systems that can solve real-world problems through teamwork."
       years: "2024–"
+      photo: "/assets/img/team/shivansh-agarwal.jpg"
       Linkedin: "https://www.linkedin.com/in/shivanshagarwal"
 
 - group: "M.Tech. students"
