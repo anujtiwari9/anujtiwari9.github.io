@@ -61,16 +61,16 @@
       themes: []
       pub_name: ""
     - name: "Sobia Shafi"
-      short_bio: "Ph.D. scholar in the Distributed Intelligence & Robotics Lab."
-      bio: ""
+      short_bio: "Ph.D. scholar working on contact-rich robotic manipulation using imitation learning."
+      bio: "Sobia Shafi is a Ph.D. scholar in the Distributed Intelligence & Robotics Lab. She focuses on contact-rich robotic manipulation using imitation learning. Her interests lie at the intersection of classical control and modern robotics."
       photo: ""
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/sobia-shafi-74032a139/"
       years: ""
-      email: ""
-      program: ""
-      interests: []
+      email: "id25d018@smail.iitm.ac.in"
+      program: "Ph.D."
+      interests: ["Contact-rich manipulation", "Imitation learning", "Classical control", "Modern robotics"]
       projects: []
-      themes: []
+      themes: [manipulation]
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
       short_bio: "Ph.D. scholar in the Distributed Intelligence & Robotics Lab."
