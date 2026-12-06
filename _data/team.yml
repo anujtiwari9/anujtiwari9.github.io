@@ -8,8 +8,15 @@
 #   email:     official email; empty hides the email button on their page
 #   program:   e.g. "M.S. by Research, Mechanical Engineering"; empty shows the group name
 #   interests: list of short research interests, e.g. ["Swarm robotics", "Formation control"]
-#   themes:    research themes they work on, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
-#   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page
+#   projects:  projects they are part of, each with title, text and an optional link, e.g.
+#                projects:
+#                  - title: "Drone swarm testbed"
+#                    text: "One line on the project and their role."
+#                    link: "/research/#coordination"
+#              shown as "Projects" on their page; leave as [] when none
+#   themes:    related lab research areas, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
+#              shown as "Related projects"
+#   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
 # Each group has a "short" label used on the buttons at the top of the People page.
@@ -26,6 +33,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Atish Dehury"
@@ -37,6 +45,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Shriman Keshri"
@@ -48,6 +57,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Sobia Shafi"
@@ -59,6 +69,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
@@ -70,6 +81,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
 
@@ -85,6 +97,7 @@
       email: ""
       program: "M.S. by Research, Mechanical Engineering"
       interests: ["Swarm robotics", "Formation control", "Decentralised navigation", "Autonomous robots"]
+      projects: []
       themes: [coordination, networks]
       pub_name: "S. Agarwal"
     - name: "Aryan S Duge"
@@ -96,6 +109,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Muthukumarasamy M"
@@ -107,6 +121,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
 
@@ -122,6 +137,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Shubham Saini"
@@ -133,6 +149,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Abhishek Dhalpe"
@@ -144,6 +161,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Abdullah K"
@@ -155,6 +173,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Swapnil Mehta"
@@ -166,6 +185,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Sai Charan"
@@ -177,6 +197,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Yash Pathak"
@@ -188,6 +209,7 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""
     - name: "Venkatesh"
@@ -199,5 +221,6 @@
       email: ""
       program: ""
       interests: []
+      projects: []
       themes: []
       pub_name: ""

@@ -48,9 +48,28 @@ layout: g
   {% include g-pixels.html tone="page" seed=6 %}
 </section>
 
+{% if m.projects.size > 0 %}
+<section class="g-in pp-section">
+  <div class="j-head"><h2>Projects</h2></div>
+  <div class="pp-projects">
+    {% for pr in m.projects %}
+    <a class="pp-project" href="{{ pr.link | default: '/research/' | relative_url }}">
+      <span class="pp-project-art pp-art-{{ forloop.index | modulo: 4 | plus: 1 }}" aria-hidden="true"><span></span></span>
+      <span class="pp-project-text">
+        <span class="j-tag">Part of</span>
+        <h3>{{ pr.title }}</h3>
+        <span>{{ pr.text }}</span>
+      </span>
+      <span class="pp-go" aria-hidden="true">→</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {% if m.themes.size > 0 %}
 <section class="g-in pp-section">
-  <div class="j-head"><h2>Connected projects</h2><a class="h-pill" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">›</span></a></div>
+  <div class="j-head"><h2>{% if m.projects.size > 0 %}Related projects in the lab{% else %}Related projects{% endif %}</h2><a class="h-pill" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">›</span></a></div>
   <div class="pp-projects">
     {% for id in m.themes %}{% assign t = site.data.research | where: "id", id | first %}{% if t %}
     <a class="pp-project" href="{{ '/research/' | relative_url }}#{{ t.id }}">
@@ -69,18 +88,11 @@ layout: g
 
 {%- assign own = "" | split: "" -%}
 {%- if m.pub_name != "" -%}{%- for pb in site.data.publications -%}{%- if pb.authors contains m.pub_name -%}{%- assign own = own | push: pb -%}{%- endif -%}{%- endfor -%}{%- endif -%}
-{%- assign related = "" | split: "" -%}
-{%- if own.size == 0 -%}{%- for pb in site.data.publications -%}{%- assign hit = false -%}{%- for id in m.themes -%}{%- if pb.themes contains id -%}{%- assign hit = true -%}{%- endif -%}{%- endfor -%}{%- if hit and related.size < 4 -%}{%- assign related = related | push: pb -%}{%- endif -%}{%- endfor -%}{%- endif -%}
-{% if own.size > 0 or related.size > 0 %}
+{% if own.size > 0 %}
 <section class="g-in pp-section">
-  <div class="j-head">
-    <h2>{% if own.size > 0 %}Publications{% else %}Related publications from the lab{% endif %}</h2>
-    <a class="h-pill" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">›</span></a>
-  </div>
-  {% if own.size == 0 %}<p class="pp-note">{{ words.first }}'s own papers will be listed here once published. Meanwhile, recent lab work in the same research areas:</p>{% endif %}
+  <div class="j-head"><h2>Publications</h2><a class="h-pill" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">›</span></a></div>
   <div class="pp-papers">
     {% for pb in own %}{% include pp-paper.html pb=pb %}{% endfor %}
-    {% for pb in related %}{% include pp-paper.html pb=pb %}{% endfor %}
   </div>
 </section>
 {% endif %}

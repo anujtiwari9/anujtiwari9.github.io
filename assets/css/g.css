@@ -367,7 +367,6 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .pp-go { position: absolute; right: 20px; bottom: 20px; width: 34px; height: 34px; border-radius: 999px; background: var(--g-burgundy); color: #fff; display: inline-flex; align-items: center; justify-content: center; transition: transform .2s var(--g-ease); }
 .pp-project:hover .pp-go { transform: translateX(3px); }
 
-.pp-note { margin: 0; font-size: 14px; line-height: 1.6; color: var(--g-muted); max-width: 720px; }
 .pp-papers { border-top: 1px solid var(--g-line); }
 .g a.pp-paper { position: relative; display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 24px; padding-block: 22px; border-bottom: 1px solid var(--g-line); color: var(--g-ink); text-decoration: none; }
 .pp-paper::before { content: ""; position: absolute; left: -16px; top: 22px; bottom: 22px; width: 2px; background: var(--g-burgundy); transform: scaleY(0); transform-origin: top; transition: transform .22s var(--g-ease); }
