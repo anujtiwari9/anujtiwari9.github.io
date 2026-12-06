@@ -1,0 +1,124 @@
+---
+layout: g
+title: Join us
+permalink: /join/
+description: "Openings for Ph.D., M.S., M.Tech. and dual degree students, project students and research partners at the DIRo Lab, IIT Madras."
+
+# EDIT THIS PAGE: change the text below. Each "- " line is one item.
+lede: "The DIRo Lab welcomes motivated students and partners who want to build robot teams that work in the real world."
+
+themes:
+  - tag: "Multi-robot systems"
+    title: "Decentralised multi-agent autonomy"
+  - tag: "Robot learning"
+    title: "Vision-based robot learning for manipulation"
+  - tag: "Learning and control"
+    title: "Safe reinforcement learning"
+  - tag: "Legged robots"
+    title: "Legged locomotion and control"
+
+paths:
+  - title: "Prospective students"
+    meta: "Ph.D. · M.S. · M.Tech. · Dual Degree"
+    text: "Students with a background in mechanical, electrical, computer science, aerospace or related areas are welcome to apply. Admissions go through the official IIT Madras admission process: please apply through it first, as writing to us does not replace it."
+  - title: "Undergraduate and project students"
+    meta: "IIT Madras students"
+    text: "Students interested in short projects can email with their department, year, and the topic they would like to try."
+  - title: "Industry and academic partners"
+    meta: "Collaborations"
+    text: "We seek collaborations on engineering problems in manufacturing, recycling and remanufacturing, and warehouse logistics. If you have a problem that needs teams of robots, get in touch."
+
+before_you_email:
+  - "A short note on which of our research themes interests you, and why."
+  - "Your CV, and a link to any code or projects."
+  - "The program you are applying to, and your expected start date."
+---
+{% assign p = site.data.profile %}
+
+<section class="g-in j-hero-wrap">
+  <div class="j-hero">
+    <span class="j-glow" aria-hidden="true"></span>
+    <span class="j-grid" aria-hidden="true"></span>
+    <span class="g-ring j-ring-1" aria-hidden="true"></span>
+    <span class="g-ring j-ring-2" aria-hidden="true"></span>
+    <span class="g-dots j-dots" aria-hidden="true"></span>
+    <span class="j-grain" aria-hidden="true"></span>
+    <div class="j-hero-text">
+      <span class="h-label">Opportunities · {{ p.lab_short }}</span>
+      <h1>Join the lab.</h1>
+      <p>{{ page.lede }}</p>
+      <div class="j-btns">
+        <a class="g-btn g-btn-primary" href="#apply">How to apply</a>
+        <a class="g-btn g-btn-glass" href="mailto:{{ p.email }}">Email the lab</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="g-in j-section">
+  <div class="j-head">
+    <h2>What you would work on</h2>
+    <a class="h-pill" href="{{ '/research/' | relative_url }}">Our research <span aria-hidden="true">›</span></a>
+  </div>
+  <div class="j-themes">
+    {% for t in page.themes %}
+    <article class="j-theme j-theme-{{ forloop.index }}">
+      <div class="j-theme-art" aria-hidden="true"><span></span><span></span></div>
+      <span class="j-tag">{{ t.tag }}</span>
+      <h3>{{ t.title }}</h3>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="j-strip" aria-hidden="true">{% include g-pixels.html tone="band" seed=7 %}</div>
+
+<section class="j-paths-band">
+  <div class="g-in j-section">
+    <div class="j-head"><h2>Ways to join</h2></div>
+    <div class="j-paths">
+      {% for path in page.paths %}
+      <article class="j-path">
+        <div class="j-path-top">
+          <span class="j-path-n">0{{ forloop.index }}</span>
+          <span class="j-path-art j-path-art-{{ forloop.index }}" aria-hidden="true"></span>
+        </div>
+        <span class="j-tag">{{ path.meta }}</span>
+        <h3>{{ path.title }}</h3>
+        <p>{{ path.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+  {% include g-pixels.html tone="page" seed=3 %}
+</section>
+
+<section class="g-in j-section" id="apply">
+  <div class="j-apply">
+    <div class="j-apply-side">
+      <span class="h-label">How to apply</span>
+      <h2>Before you email</h2>
+      <p>Apply through the IIT Madras admission process first. Then write to <a href="mailto:{{ p.email }}">{{ p.email }}</a> and include:</p>
+      <span class="g-stripes j-apply-stripes" aria-hidden="true"></span>
+    </div>
+    <ol class="j-steps">
+      {% for item in page.before_you_email %}
+      <li><span class="j-step-n" aria-hidden="true">0{{ forloop.index }}</span><span>{{ item }}</span></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<div class="j-strip" aria-hidden="true">{% include g-pixels.html tone="band" seed=9 %}</div>
+<section class="p-join">
+  <div class="g-in">
+    <div class="p-join-text">
+      <span class="p-join-plus" aria-hidden="true">+</span>
+      <div>
+        <h2>Ready to apply?<br><span>Write to the lab.</span></h2>
+        <p>Questions about admissions, projects or collaborations are welcome by email.</p>
+      </div>
+    </div>
+    <a class="p-join-link j-mail-link" href="mailto:{{ p.email }}"><span aria-hidden="true">→</span>{{ p.email }}</a>
+  </div>
+</section>
