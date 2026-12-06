@@ -5,6 +5,12 @@
 #   photo:     e.g. "/assets/img/team/suman.jpg"; empty shows their initials
 #   linkedin:  full LinkedIn URL; empty hides the LinkedIn button
 #   years:     e.g. "2024–" for current members, "2022–26" for alumni (shown on alumni rows)
+#   email:     official email; empty hides the email button on their page
+#   program:   e.g. "M.S. by Research, Mechanical Engineering"; empty shows the group name
+#   interests: list of short research interests, e.g. ["Swarm robotics", "Formation control"]
+#   themes:    research themes they work on, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
+#   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page
+# Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
 # Each group has a "short" label used on the buttons at the top of the People page.
 
@@ -17,30 +23,55 @@
       photo: ""
       linkedin: ""
       years: "2024–"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Atish Dehury"
       short_bio: "Ph.D. scholar researching force control in robot-assisted incremental forming."
       bio: ""
       photo: ""
       linkedin: ""
       years: "2024–"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Shriman Keshri"
       short_bio: "Ph.D. scholar researching multi-agent reinforcement learning for autonomous warehouses."
       bio: ""
       photo: ""
       linkedin: ""
       years: "2024–"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Sobia Shafi"
       short_bio: "Ph.D. scholar in the Distributed Intelligence & Robotics Lab."
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
       short_bio: "Ph.D. scholar in the Distributed Intelligence & Robotics Lab."
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
 
 - group: "M.S. by Research"
   short: "M.S."
@@ -51,18 +82,33 @@
       photo: "/assets/img/team/shivansh-agarwal.jpg"
       linkedin: "https://www.linkedin.com/in/shivanshagarwal"
       years: "2024–"
+      email: ""
+      program: "M.S. by Research, Mechanical Engineering"
+      interests: ["Swarm robotics", "Formation control", "Decentralised navigation", "Autonomous robots"]
+      themes: [coordination, networks]
+      pub_name: "S. Agarwal"
     - name: "Aryan S Duge"
       short_bio: "M.S. scholar in the Distributed Intelligence & Robotics Lab."
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Muthukumarasamy M"
       short_bio: "M.S. scholar in the Distributed Intelligence & Robotics Lab."
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
 
 - group: "Alumni"
   short: "Alumni"
@@ -73,45 +119,85 @@
       photo: ""
       linkedin: ""
       years: "2024–26"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Shubham Saini"
       short_bio: "M.Tech. · Learning from demonstration for cooperative robots"
       bio: ""
       photo: ""
       linkedin: ""
       years: "2024–26"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Abhishek Dhalpe"
       short_bio: "Dual Degree · Formation control of multi-robot networks"
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Abdullah K"
       short_bio: "Dual Degree · Shared control of multi-UAV networks for payload transport"
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Swapnil Mehta"
       short_bio: "Dual Degree · Precision landing of UAVs on moving platforms"
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Sai Charan"
       short_bio: "Dual Degree · Reinforcement learning for autonomous conflict resolution"
       bio: ""
       photo: ""
       linkedin: ""
       years: ""
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Yash Pathak"
       short_bio: "M.Tech. · Path planning for robot manipulators in shared workspaces"
       bio: ""
       photo: ""
       linkedin: ""
       years: "2023–25"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""
     - name: "Venkatesh"
       short_bio: "M.Tech. · Position control of cooperative robots in double-sided incremental forming"
       bio: ""
       photo: ""
       linkedin: ""
       years: "2023–25"
+      email: ""
+      program: ""
+      interests: []
+      themes: []
+      pub_name: ""

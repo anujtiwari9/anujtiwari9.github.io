@@ -15,7 +15,7 @@ Decorative pixel strip, 40 squares wide. It fills up row by row, so it reads as 
       {%- assign k = "" -%}
       {%- if r == 2 -%}{%- if v < 9 -%}{%- assign k = "a" -%}{%- else -%}{%- assign k = "b" -%}{%- endif -%}
       {%- elsif r == 1 -%}{%- if v >= 9 -%}{%- assign k = "b" -%}{%- elsif v >= 4 -%}{%- assign k = "a" -%}{%- endif -%}
-      {%- elsif v >= 7 -%}{%- assign m = v | modulo: 3 -%}{%- if m == 0 -%}{%- assign k = "b" -%}{%- else -%}{%- assign k = "a" -%}{%- endif -%}
+      {%- elsif v >= 7 -%}{%- assign px_m = v | modulo: 3 -%}{%- if px_m == 0 -%}{%- assign k = "b" -%}{%- else -%}{%- assign k = "a" -%}{%- endif -%}
       {%- endif -%}
       <i{% if k != "" %} class="{{ k }}"{% else %}{% assign cr = c | plus: r | modulo: 2 %}{% if cr == 0 %} class="w" style="--w:{{ c | times: 90 | plus: seed }}ms"{% endif %}{% endif %}></i>
     {%- endfor -%}

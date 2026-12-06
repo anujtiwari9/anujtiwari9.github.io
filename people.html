@@ -71,7 +71,7 @@ description: "Faculty, students and alumni of the Distributed Intelligence & Rob
         {% endif %}
         <div class="p-card-body">
           <div class="p-card-name">
-            <h4>{{ m.name }}</h4>
+            {% assign slug = m.name | slugify %}<h4><a class="p-card-link" href="{{ '/people/' | append: slug | append: '/' | relative_url }}">{{ m.name }}</a></h4>
             {% if m.linkedin != "" %}<a class="p-li" href="{{ m.linkedin }}" target="_blank" rel="noopener" aria-label="{{ m.name }} on LinkedIn" title="LinkedIn">{{ li_icon }}</a>{% endif %}
           </div>
           <p>{{ m.short_bio | default: m.bio }}</p>
