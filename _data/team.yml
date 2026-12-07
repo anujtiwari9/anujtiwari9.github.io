@@ -32,8 +32,8 @@
   short: "Ph.D."
   members:
     - name: "Suman Midda"
-      short_bio: "Researching safe reinforcement learning for autonomous robotic systems, combining control barrier functions with learned policies."
-      bio: "Suman Midda is a Direct Ph.D. (M.S. + Ph.D.) scholar in the Distributed Intelligence & Robotics Lab. His research aims to make reinforcement learning reliable enough for real-world deployment by layering control-theoretic safety and stability guarantees, such as control barrier and control Lyapunov functions, over learned policies, with applications in autonomous driving and connected vehicles. Before joining IIT Madras in 2024, he was a Junior Research Fellow at IIT (ISM) Dhanbad, working on sensing and cyber-physical systems for mine safety. He holds a B.Tech. in Civil Engineering and a postgraduate diploma in statistical methods and analytics from the Indian Statistical Institute, Kolkata."
+      short_bio: "Works on safe reinforcement learning for autonomous robotic systems."
+      bio: "Suman Midda is a Direct Ph.D. (M.S. + Ph.D.) scholar in the Distributed Intelligence & Robotics Lab. His research aims to make reinforcement learning reliable enough for real-world deployment by layering control-theoretic safety and stability guarantees, such as control barrier and control Lyapunov functions, over learned policies, with applications in autonomous driving and connected vehicles."
       photo: "/assets/img/team/suman-midda.jpg"
       linkedin: "https://www.linkedin.com/in/suman-midda-39388b148/"
       years: "2024–"
@@ -56,7 +56,7 @@
       themes: []
       pub_name: ""
     - name: "Shriman Keshri"
-      short_bio: "Researching multi-agent reinforcement learning for autonomous warehouses."
+      short_bio: "Works with multi-agent reinforcement learning for autonomous warehouses."
       bio: ""
       photo: "/assets/img/team/shriman-keshri.jpg"
       linkedin: "https://www.linkedin.com/in/shrimansoft/"
@@ -86,7 +86,7 @@
       co_advisor: "Aritra Pal"
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
-      short_bio: "Ph.D. scholar researching bio-inspired swarm robotics: mathematical modelling of collective flocking, swarm fragmentation and regrouping."
+      short_bio: "Working on bio-inspired swarm robotics: mathematical modelling of collective flocking, swarm fragmentation and regrouping."
       bio: ""
       photo: "/assets/img/team/asmita-chakraborty.jpg"
       linkedin: "https://www.linkedin.com/in/asmitachakraborty"
@@ -103,7 +103,7 @@
   short: "M.S."
   members:
     - name: "Shivansh Agarwal"
-      short_bio: "M.S. scholar researching decentralised coordination of drone teams: formation control and navigation without a central controller."
+      short_bio: "working on decentralised coordination of drone teams: formation control and navigation without a central controller."
       bio: "I am pursuing my M.S. in Mechanical Engineering at IIT Madras, where I work at the Distributed Intelligence and Robotics (DIRo) Lab. My research focuses on developing ways for a group of drones to work together, move in desired formations, and reach their destinations without relying on a single central controller. I use mathematics and computer simulations to understand how these drones can coordinate with one another reliably and efficiently. I am particularly interested in autonomous robots, swarm robotics, and developing intelligent robotic systems that can solve real-world problems through teamwork."
       photo: "/assets/img/team/shivansh-agarwal.jpg"
       linkedin: "https://www.linkedin.com/in/shivanshagarwal"
