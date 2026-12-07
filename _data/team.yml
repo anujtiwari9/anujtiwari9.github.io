@@ -102,17 +102,17 @@
       projects: []
       themes: [coordination, networks]
       pub_name: "S. Agarwal"
-    - name: "Aryan S Duge"
-      short_bio: "M.S. scholar in the Distributed Intelligence & Robotics Lab."
-      bio: ""
-      photo: ""
-      linkedin: ""
-      years: ""
+    - name: "Aryan Duge"
+      short_bio: "Working on informative path planning for radio map estimation and data-driven control for contact-implicit tasks."
+      bio: "Aryan Duge joined the Distributed Intelligence & Robotics Lab in January 2026 as an M.S. by Research scholar in Mechanical Engineering. Aryan works on informative path planning for radio map estimation, and on data-driven control for contact-implicit tasks."
+      photo: "/assets/img/team/aryan-duge.jpg"
+      linkedin: "https://www.linkedin.com/in/aryan-duge-51b049249"
+      years: "2026–"
       email: ""
-      program: ""
-      interests: []
+      program: "M.S. by Research, Mechanical Engineering"
+      interests: ["Informative path planning", "Radio map estimation", "Data-driven control", "Contact-implicit tasks"]
       projects: []
-      themes: []
+      themes: [manipulation]
       pub_name: ""
     - name: "Muthukumarasamy M"
       short_bio: "M.S. scholar in the Distributed Intelligence & Robotics Lab."
