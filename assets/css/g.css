@@ -29,7 +29,8 @@ body.g :focus-visible { outline: 2px solid var(--g-burgundy); outline-offset: 2p
 
 /* ---------- Header ---------- */
 .g-header { background: var(--g-page); font-family: var(--g-font); position: relative; z-index: 10; }
-.g-header-line { border-bottom: 1px solid var(--g-line); }
+/* Pages still on the older layout get the same cream page, so the navbar and top of every page look alike. */
+body:not(.g), body:not(.g) .intro { background: var(--g-page); }
 .g-bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 22px; }
 .g-brand img { height: 38px; width: auto; display: block; }
 .g-menu { display: flex; align-items: center; gap: 24px; flex: 1; justify-content: space-between; }
@@ -327,6 +328,45 @@ a.h-pill:hover { border-color: var(--g-ink); }
   .j-hero .g-ring, .c-mail .g-ring { animation: g-float 30s ease-in-out infinite alternate; }
   .j-ring-2, .c-mail-ring-2 { animation-duration: 36s; animation-direction: alternate-reverse; }
   @keyframes g-float { to { transform: translate3d(-3%, 4%, 0); } }
+}
+
+/* ---------- Micro-interactions ---------- */
+.g-btn-primary:hover, .g-btn-line:hover, .g-btn-glass:hover { transform: translateY(-1px); }
+.g-brand img { transition: opacity .25s var(--g-ease); }
+.g-brand:hover img { opacity: .82; }
+.c-card, .j-theme { transition: transform .35s var(--g-ease), box-shadow .35s var(--g-ease); }
+.c-card:hover, .j-theme:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -20px rgba(30, 10, 14, .45); }
+.c-card-art svg, .c-card-art .g-dots, .j-theme-art { transition: transform .8s var(--g-ease); }
+.c-card:hover .c-card-art svg, .c-card:hover .c-card-art .g-dots, .j-theme:hover .j-theme-art { transform: scale(1.05); }
+.j-path { transition: transform .35s var(--g-ease), border-color .35s var(--g-ease), background .35s var(--g-ease); }
+.j-path:hover { transform: translateY(-4px); border-color: rgba(239, 217, 184, .5); background: rgba(255, 255, 255, .07); }
+.c-field > span { transition: color .2s var(--g-ease); }
+.c-field:focus-within > span { color: var(--g-page); }
+.c-field input:focus, .c-field textarea:focus { box-shadow: 0 0 0 4px rgba(239, 217, 184, .12); }
+.c-form-btn > span { display: inline-block; transition: transform .25s var(--g-ease); }
+.c-form-btn:hover > span { transform: translateX(4px); }
+.c-band-coords div { transition: background .3s var(--g-ease); }
+.c-band-coords div:hover { background: rgba(251, 248, 243, .06); }
+
+/* ---------- Entrance and scroll motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Top of each page rises in, a beat apart */
+  .p-hero-main > *, .p-hero-side, .pp-hero > *, .j-hero-text > * { animation: g-rise .9s var(--g-ease) both; }
+  .p-hero-main > :nth-child(2), .j-hero-text > :nth-child(2), .pp-hero > :nth-child(2) { animation-delay: .08s; }
+  .p-hero-side, .j-hero-text > :nth-child(3) { animation-delay: .16s; }
+  .j-hero-text > :nth-child(4) { animation-delay: .24s; }
+  @keyframes g-rise { from { opacity: 0; transform: translateY(16px); } }
+  /* Blocks further down fade up as they scroll into view (class added by assets/js/site.js) */
+  .g-reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--g-ease), transform .9s var(--g-ease); transition-delay: var(--g-d, 0s); }
+  .g-reveal.is-in { opacity: 1; transform: none; }
+  /* Aurora band: sparkles twinkle, the arcs breathe */
+  .c-band-spark-1 { animation: g-twinkle 4.5s ease-in-out infinite; }
+  .c-band-spark-2 { animation: g-twinkle 6s ease-in-out 1.4s infinite; }
+  @keyframes g-twinkle { 50% { opacity: .2; transform: scale(.6) rotate(45deg); } }
+  .c-band-orbit { animation: g-breathe 14s ease-in-out infinite alternate; }
+  .c-band-orbit-2 { animation-duration: 18s; }
+  .c-band-orbit-3 { animation-duration: 22s; animation-direction: alternate-reverse; }
+  @keyframes g-breathe { to { transform: translateX(-50%) translateY(-12px); } }
 }
 
 @media (max-width: 1000px) {
