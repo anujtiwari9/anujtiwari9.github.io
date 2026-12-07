@@ -2,9 +2,11 @@
 # Fields: date (any text), text, link (optional)
 # On the home page the first three items show as cards: tag is the small label on the date badge,
 # title (optional) is a shorter headline for the card; without it the card shows text.
+# img (optional) is a photo for the card background; without it the card uses an abstract background.
 - date: "2026"
   tag: "Preprint"
   title: "New preprint on failure detection and recovery in contact-rich manipulation"
+  img: "/assets/img/home/manipulation.webp"
   text: "Preprint: Task-aware Dynamic Movement Primitives for failure detection and recovery in contact-rich manipulation."
   link: "https://arxiv.org/pdf/2609.23151"
 - date: "2025"

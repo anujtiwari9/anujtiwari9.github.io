@@ -76,7 +76,7 @@ permalink: /
       <span class="hm-more">Read more ›</span>
     </a>
     <a class="hm-m hm-m-c" href="https://arxiv.org/pdf/2609.23151" target="_blank" rel="noopener">
-      <div class="hm-m-img hm-4x3"><img src="{{ '/assets/img/home/lab-arms.jpg' | relative_url }}" alt="A robot arm stacking blocks on a test bench while a second arm holds a part" width="960" height="720" loading="lazy"></div>
+      <div class="hm-m-img hm-1x1"><img src="{{ '/assets/img/home/manipulation.webp' | relative_url }}" alt="A robot arm holding a block in its gripper above a test bench with shape-sorting blocks, in the lab" width="1000" height="1000" loading="lazy"></div>
       <span class="hm-tag">Robot learning · arXiv 2026</span>
       <h3>Failure-Aware Manipulation</h3>
       <p>Task-aware movement primitives that detect failures during contact-rich manipulation and recover from them autonomously.</p>
@@ -94,6 +94,8 @@ permalink: /
   </div>
 </section>
 
+{% comment %}Lab news is hidden for now. To show it again, delete this comment tag and the endcomment tag after the section.{% endcomment %}
+{% comment %}
 <section class="hm-news">
   <div class="g-in hm-news-in">
     <h2>Lab news</h2>
@@ -101,8 +103,10 @@ permalink: /
       {% for n in site.data.news limit: 3 %}
       {% assign yr = n.date | split: " " | last %}
       {% if n.link %}<a class="hm-card" href="{{ n.link }}" target="_blank" rel="noopener">{% else %}<div class="hm-card">{% endif %}
-        <span class="hm-card-bg hm-card-bg-{{ forloop.index0 | modulo: 3 | plus: 1 }}" aria-hidden="true"></span>
-        <span class="hm-card-shade" aria-hidden="true"></span>
+        {% if n.img %}<img class="hm-card-img" src="{{ n.img | relative_url }}" alt="" loading="lazy">
+        <span class="hm-card-shade hm-card-shade-photo" aria-hidden="true"></span>
+        {% else %}<span class="hm-card-bg hm-card-bg-{{ forloop.index0 | modulo: 3 | plus: 1 }}" aria-hidden="true"></span>
+        <span class="hm-card-shade" aria-hidden="true"></span>{% endif %}
         <div class="hm-card-body">
           <h3>{{ n.title | default: n.text }}</h3>
           <div class="hm-card-meta">
@@ -114,6 +118,7 @@ permalink: /
     </div>
   </div>
 </section>
+{% endcomment %}
 
 <section class="g-in hm-papers">
   <h2>Highlighted papers</h2>
