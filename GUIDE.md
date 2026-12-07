@@ -28,7 +28,7 @@ Keep this open when you edit the site. Every task below says which file to open 
 | Talks and workshops | `_data/talks.yml` |
 | Videos and photos on the "In the lab" page | `_data/gallery.yml` |
 | Menu at the top | `_data/navigation.yml` |
-| "Join us" page text | `join.md` |
+| "Join us" page text (themes, ways to join, checklist) | the top of `join.html`, between the `---` lines |
 | CV page | `cv.md` |
 | Home page headline and buttons | `index.html` |
 | Colours and fonts | `assets/css/style.css` (top of the file) |
@@ -111,8 +111,11 @@ Open `_data/research.yml`. `title`, `summary` (home page card), `body` (paragrap
 ### Add a course or talk
 Copy an existing block in `_data/teaching.yml` or `_data/talks.yml`, newest first, and edit it.
 
-### Edit the Join us page or CV
-Open `join.md` or `cv.md`. These are written in Markdown: `##` is a heading, `**bold**`, `- ` starts a bullet, `[text](https://link)` is a link. Do not delete the lines between the `---` markers at the very top.
+### Edit the Join us page
+Open `join.html`. All its text sits at the top of the file, between the two `---` lines: `lede` (the intro), `themes`, `paths` (ways to join) and `before_you_email` (the checklist). Change the text inside the quotes; to add an item, copy a whole `- ` block. Leave everything below the second `---` alone.
+
+### Edit the CV
+Open `cv.md`. It is written in Markdown: `##` is a heading, `**bold**`, `- ` starts a bullet, `[text](https://link)` is a link. Do not delete the lines between the `---` markers at the very top.
 
 ## 4. Pictures and videos on research themes
 
@@ -263,5 +266,5 @@ assets/js/           menu and home-page animation
 assets/img/          your pictures (profile, team/, research/)
 assets/video/        MP4 files, if any
 index.html  research.html  publications.html  people.html
-teaching.html  contact.html  join.md  cv.md      the pages
+teaching.html  contact.html  join.html  cv.md      the pages
 ```
