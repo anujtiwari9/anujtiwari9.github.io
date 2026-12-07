@@ -25,7 +25,7 @@ layout: g
     </div>
     <dl class="p-facts pp-facts">
       <div><dt>Program</dt><dd>{{ m.program | default: grp.group }}</dd></div>
-      <div><dt>Since</dt><dd>{{ m.joined | default: m.years | remove: "–" | default: "—" }}</dd></div>
+      <div><dt>Joined</dt><dd>{{ m.joined | default: m.years | remove: "–" | default: "—" }}</dd></div>
       {% if m.co_advisor %}<div><dt>Co-PI</dt><dd class="pp-co-name">Dr {{ m.co_advisor }}</dd></div>{% endif %}
     </dl>
     {% if m.joint_degree %}{% assign jd = m.joint_degree %}

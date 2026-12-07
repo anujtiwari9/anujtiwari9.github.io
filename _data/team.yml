@@ -5,7 +5,7 @@
 #   photo:     e.g. "/assets/img/team/suman.jpg"; empty shows their initials
 #   linkedin:  full LinkedIn URL; empty hides the LinkedIn button
 #   years:     e.g. "2024–" for current members, "2022–26" for alumni (shown on alumni rows)
-#   joined:    optional month and year of joining, e.g. "Jan 2026"; shown as "Since" on their page (falls back to the year in years)
+#   joined:    optional month and year of joining, e.g. "Jan 2026"; shown as "Joined" on their page (falls back to the year in years)
 #   email:     official email; empty hides the email button on their page
 #   program:   e.g. "M.S. by Research, Mechanical Engineering"; empty shows the group name
 #   interests: list of short research interests, e.g. ["Swarm robotics", "Formation control"]
