@@ -1,0 +1,23 @@
+{%- comment -%}
+Decorative pixel strip, 40 squares wide. It fills up row by row, so it reads as one colour dissolving into the next.
+  {% include g-pixels.html tone="page" %}  squares in the page colour (place at the bottom of a dark or photo section)
+  tone="band"                               page-coloured strip with burgundy squares (place just above a burgundy section)
+  seed=3                                    any number; changes the pattern
+{%- endcomment -%}
+{%- assign seed = include.seed | default: 0 | times: 13 -%}
+<div class="g-pixels g-pixels-{{ include.tone | default: 'page' }}" aria-hidden="true">
+  {%- for i in (0..2) -%}
+    {%- assign r = i -%}
+    {%- for c in (0..39) -%}
+      {%- assign sq = c | times: c | modulo: 7 -%}
+      {%- assign r11 = r | times: 11 -%}
+      {%- assign v = c | times: 37 | plus: sq | plus: seed | plus: r11 | modulo: 10 -%}
+      {%- assign k = "" -%}
+      {%- if r == 2 -%}{%- if v < 9 -%}{%- assign k = "a" -%}{%- else -%}{%- assign k = "b" -%}{%- endif -%}
+      {%- elsif r == 1 -%}{%- if v >= 9 -%}{%- assign k = "b" -%}{%- elsif v >= 4 -%}{%- assign k = "a" -%}{%- endif -%}
+      {%- elsif v >= 7 -%}{%- assign px_m = v | modulo: 3 -%}{%- if px_m == 0 -%}{%- assign k = "b" -%}{%- else -%}{%- assign k = "a" -%}{%- endif -%}
+      {%- endif -%}
+      <i{% if k != "" %} class="{{ k }}"{% else %}{% assign cr = c | plus: r | modulo: 2 %}{% if cr == 0 %} class="w" style="--w:{{ c | times: 90 | plus: seed }}ms"{% endif %}{% endif %}></i>
+    {%- endfor -%}
+  {%- endfor -%}
+</div>

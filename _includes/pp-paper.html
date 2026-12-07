@@ -1,0 +1,9 @@
+{%- assign pb = include.pb -%}
+{%- capture url -%}{% if pb.doi %}https://doi.org/{{ pb.doi }}{% elsif pb.link %}{{ pb.link }}{% else %}{{ '/publications/' | relative_url }}{% endif %}{%- endcapture -%}
+<a class="pp-paper" href="{{ url }}">
+  <span class="pp-paper-year">{{ pb.year }}</span>
+  <span class="pp-paper-text">
+    <span class="pp-paper-title">{{ pb.title }}</span>
+    <span class="pp-paper-meta">{{ pb.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }} · {{ pb.venue }}</span>
+  </span>
+</a>
