@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 592 122" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-393,-517.691739)">
+        <g transform="matrix(0.400553,0,0,0.400553,310.085545,407.539685)">
+            <path d="M292.503,275C315.178,275 336.925,284.008 352.959,300.041C368.992,316.075 378,337.822 378,360.497L378,360.503C378,383.178 368.992,404.925 352.959,420.959C336.925,436.992 315.178,446 292.503,446L207,446L207,275L292.503,275Z" style="fill:url(#_Linear1);"/>
+        </g>
+        <g transform="matrix(0.243113,0,0,0.123689,343.487308,559.582058)">
+            <clipPath id="_clip2">
+                <path d="M334.506,275C346.041,275 357.104,284.007 365.261,300.039C373.418,316.071 378,337.816 378,360.489C378,360.496 378,360.504 378,360.511C378,383.184 373.418,404.929 365.261,420.961C357.104,436.993 346.041,446 334.506,446C283.844,446 207,446 207,446L207,275L334.506,275Z"/>
+            </clipPath>
+            <g clip-path="url(#_clip2)">
+                <g transform="matrix(4.113318,-0,-0,8.084797,203.661439,-338.674736)">
+                    <use xlink:href="#_Image3" x="0.812" y="75.905" width="42px" height="22px"/>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(0.243113,0,0,0.123689,343.487308,584.136446)">
+            <clipPath id="_clip4">
+                <path d="M291.003,275C314.076,275 336.204,293.015 352.519,325.083C368.834,357.15 378,400.643 378,445.994C378,445.998 378,446 378,446L207,446L207,275L291.003,275Z"/>
+            </clipPath>
+            <g clip-path="url(#_clip4)">
+                <g transform="matrix(4.113318,-0,-0,8.084797,203.661439,-537.191977)">
+                    <use xlink:href="#_Image5" x="0.812" y="100.459" width="42px" height="22px"/>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(0.301989,0,0,0.196763,336.72738,497.829233)">
+            <clipPath id="_clip6">
+                <path d="M509,275L509,446L459.649,446C452.316,446 445.283,441.529 440.098,433.571C434.913,425.613 432,414.82 432,403.566C432,352.923 432,275 432,275L509,275Z"/>
+            </clipPath>
+            <g clip-path="url(#_clip6)">
+                <g transform="matrix(3.311379,-0,-0,5.08226,186.339982,100.946429)">
+                    <use xlink:href="#_Image7" x="74.187" y="34.247" width="24px" height="34px"/>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(0.616852,0,0,0.616852,184.266602,373.965339)">
+            <circle cx="477.5" cy="258" r="25" style="fill:url(#_Linear8);"/>
+        </g>
+        <g transform="matrix(0.969338,0,0,0.969338,0.532976,364.658104)">
+            <circle cx="477.5" cy="258" r="25" style="fill:rgb(134,0,0);"/>
+        </g>
+        <g transform="matrix(1,0,0,1,145,394.728428)">
+            <g transform="matrix(0.529993,0,0,0.529993,311.194291,-229.339685)">
+                <text x="113px" y="744px" style="font-family:'Gilgan-Regular', 'Gilgan';font-size:73.99px;">Dist<tspan x="246.627px 277.259px " y="744px 744px ">ri</tspan>but<tspan x="410.738px " y="744px ">e</tspan>d Int<tspan x="611.03px " y="744px ">e</tspan>lligenc<tspan x="882.279px " y="744px ">e</tspan> &amp;</text>
+                <g transform="matrix(73.990457,0,0,73.990457,572.184774,819.472669)">
+                </g>
+                <text x="113px" y="819.473px" style="font-family:'Gilgan-Regular', 'Gilgan';font-size:73.99px;">R<tspan x="160.28px " y="819.473px ">o</tspan>bot<tspan x="320.617px " y="819.473px ">i</tspan>cs L<tspan x="479.105px " y="819.473px ">a</tspan>b</text>
+            </g>
+            <g transform="matrix(0.260926,0,0,0.260926,342.793414,36.201223)">
+                <g transform="matrix(73.990457,0,0,73.990457,490.203348,744)">
+                </g>
+                <text x="113px" y="744px" style="font-family:'Gilgan-Regular', 'Gilgan';font-size:73.99px;">II<tspan x="147.48px " y="744px ">T</tspan> Madr<tspan x="404.226px " y="744px ">a</tspan>s</text>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(157,-205,205,157,207,446)"><stop offset="0" style="stop-color:rgb(92,0,0);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(187,0,0);stop-opacity:1"/></linearGradient>
+        <image id="_Image3" width="42px" height="22px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAWACoDAREAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwIGCP/EABkQAAMBAQEAAAAAAAAAAAAAAAACAwETYf/EABcBAQEBAQAAAAAAAAAAAAAAAAIDBQb/xAAXEQADAQAAAAAAAAAAAAAAAAAAAQIS/9oADAMBAAIRAxEAPwDodp+HCuTsVQTTA5GqCaYHJRUG0wORqgmmByNURzDkWjQtM1nJjqg2mByUVBNMDkaoNp+AcjVhNMDkoqI5hyLRoWTDVcmOqCZMA5KKg2TAORqgmTAORqgmTAOSiojngci0f//Z"/>
+        <image id="_Image5" width="42px" height="22px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAWCAYAAAC2ew6NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA5ElEQVRIic2WSxKAIAxDi8P1PbKfjToKLTShOi4cFxLb5FkwzSJbEpHyEhGZjrv23LoQHbI2rw3RRhawdEnRtNbea+WFEAm4FqFhGb8SHU1L00WayUtgAQQ5Uuv6RpnGvAW8yHvJquhZ5yPT3nu/ip5t5o1pP3Vu9F8la5lxo4/EeNdQ+yibADNY6DZXJcqmZZmIMv5oFHE+gtFjvOzJhb6X1henlYo+skDUafX4e2KRoxiZ79eNHkEe0Vj5fjd6FLm3Oa/xvBpF/nZaNdGzaWm60W2u2kf/Nu3n+gp95LRbJhjjO9aJSo6DT3inAAAAAElFTkSuQmCC"/>
+        <image id="_Image7" width="24px" height="34px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAiABgDAREAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUI/8QAFxABAQEBAAAAAAAAAAAAAAAAAAMCMf/EABcBAQEBAQAAAAAAAAAAAAAAAAMFBAb/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhEDEQA/ANB0w4Kx2mdDUwKw2dD0wLUNmrFMN9ibnQ9MCsNmj0wKw2dK9MN9idnQ9MCsNnQ9MBsNmrFMKGonZo9MCsNnQ1MBsNnStRuqfkenBaNB6C0bL//Z"/>
+        <linearGradient id="_Linear8" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(45.906433,-59.94152,59.94152,45.906433,452.5,283)"><stop offset="0" style="stop-color:rgb(92,0,0);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(187,0,0);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
