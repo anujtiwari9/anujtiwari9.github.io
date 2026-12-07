@@ -25,9 +25,7 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
   <span class="g-ring c-mail-ring-2" aria-hidden="true"></span>
   <svg class="c-mail-orbit" viewBox="0 0 600 300" aria-hidden="true"><path d="M20 250 C 160 60, 420 40, 580 120" fill="none" stroke="#EFD9B8" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><circle cx="580" cy="120" r="7" fill="#EFD9B8"/><circle cx="20" cy="250" r="5" fill="#C9606B"/></svg>
   <div class="g-in c-mail-in">
-    <span class="c-mail-label">Write to us</span>
-    <h2 class="c-mail-title">Send the lab a note.</h2>
-    <p class="c-mail-sub">Fill this in and your email app opens with the message ready to send.</p>
+    <h2 class="c-mail-title">Write to Us</h2>
     {% comment %}No form service: the button opens a pre-filled email to the lab in the visitor's own email app. The script is at the bottom of this page.{% endcomment %}
     <form class="c-form" id="c-form" data-to="{{ p.email }}">
       <div class="c-form-row">
@@ -35,7 +33,7 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
         <label class="c-field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
       </div>
       <label class="c-field"><span>Message</span><textarea name="message" rows="3" placeholder="What would you like to talk about?"></textarea></label>
-      <button class="c-form-btn" type="submit">Write to the lab <span aria-hidden="true">→</span></button>
+      <button class="c-form-btn" type="submit">Send Email <span aria-hidden="true">→</span></button>
     </form>
   </div>
   {% include g-pixels.html tone="page" seed=2 %}
@@ -66,10 +64,22 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
 </section>
 
 <section class="c-band">
+  <span class="c-band-lines" aria-hidden="true"></span>
+  <svg class="c-band-horizon" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#F8D9D2"><ellipse cx="740" cy="470" rx="520" ry="250" stroke-opacity=".38"/><ellipse cx="740" cy="470" rx="400" ry="190" stroke-opacity=".22"/><ellipse cx="740" cy="470" rx="660" ry="320" stroke-opacity=".12" stroke-dasharray="2 10"/></g></svg>
+  <svg class="c-band-spark c-band-spark-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.8 16.2 11.4 24 12 16.2 12.6 12.6 16.2 12 24 11.4 16.2 7.8 12.6 0 12 7.8 11.4 11.4 7.8 12 0Z" fill="#FBF8F3"/></svg>
+  <svg class="c-band-spark c-band-spark-2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.8 16.2 11.4 24 12 16.2 12.6 12.6 16.2 12 24 11.4 16.2 7.8 12.6 0 12 7.8 11.4 11.4 7.8 12 0Z" fill="#F8D9D2"/></svg>
+  <span class="j-grain" aria-hidden="true"></span>
   <div class="g-in c-band-in">
-    <span class="g-stripes c-band-stripes" aria-hidden="true"></span>
-    <p class="c-band-text">{{ p.lab_name }}<br><span>{{ p.department }}, {{ p.institute }}, {{ p.address }}</span></p>
-    <svg class="c-band-net" viewBox="0 0 320 120" aria-hidden="true"><g stroke="#EFD9B8" stroke-width="1.2" fill="none" opacity=".7"><path d="M10 90 L80 40 L150 80 L220 30 L310 60"/><path d="M80 40 L120 110 L220 30"/></g><g fill="#EFD9B8"><circle cx="10" cy="90" r="4"/><circle cx="80" cy="40" r="6"/><circle cx="150" cy="80" r="4"/><circle cx="220" cy="30" r="7"/><circle cx="310" cy="60" r="4"/><circle cx="120" cy="110" r="5"/></g></svg>
+    <div class="c-band-text">
+      <span class="c-band-label">Find us</span>
+      <h2>{{ p.lab_name }}</h2>
+      <p>{{ p.department }}, {{ p.institute }}, {{ p.address }}</p>
+    </div>
+    <dl class="c-band-coords">
+      <div><dt>Latitude</dt><dd>12.99° N</dd></div>
+      <div><dt>Longitude</dt><dd>80.23° E</dd></div>
+      <div><dt>Room</dt><dd>{{ p.office }}</dd></div>
+    </dl>
   </div>
 </section>
 
