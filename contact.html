@@ -26,8 +26,17 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
   <svg class="c-mail-orbit" viewBox="0 0 600 300" aria-hidden="true"><path d="M20 250 C 160 60, 420 40, 580 120" fill="none" stroke="#EFD9B8" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><circle cx="580" cy="120" r="7" fill="#EFD9B8"/><circle cx="20" cy="250" r="5" fill="#C9606B"/></svg>
   <div class="g-in c-mail-in">
     <span class="c-mail-label">Write to us</span>
-    <a class="c-mail-addr" href="mailto:{{ p.email }}">{{ p.email }}</a>
-    <span class="c-mail-sub">{{ p.office }} · <a href="tel:{{ p.phone | remove: ' ' }}">{{ p.phone }}</a></span>
+    <h2 class="c-mail-title">Send the lab a note.</h2>
+    <p class="c-mail-sub">Fill this in and your email app opens with the message ready to send.</p>
+    {% comment %}No form service: the button opens a pre-filled email to the lab in the visitor's own email app. The script is at the bottom of this page.{% endcomment %}
+    <form class="c-form" id="c-form" data-to="{{ p.email }}">
+      <div class="c-form-row">
+        <label class="c-field"><span>Name</span><input name="name" type="text" autocomplete="name" required></label>
+        <label class="c-field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label class="c-field"><span>Message</span><textarea name="message" rows="3" placeholder="What would you like to talk about?"></textarea></label>
+      <button class="c-form-btn" type="submit">Write to the lab <span aria-hidden="true">→</span></button>
+    </form>
   </div>
   {% include g-pixels.html tone="page" seed=2 %}
 </section>
@@ -63,3 +72,16 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
     <svg class="c-band-net" viewBox="0 0 320 120" aria-hidden="true"><g stroke="#EFD9B8" stroke-width="1.2" fill="none" opacity=".7"><path d="M10 90 L80 40 L150 80 L220 30 L310 60"/><path d="M80 40 L120 110 L220 30"/></g><g fill="#EFD9B8"><circle cx="10" cy="90" r="4"/><circle cx="80" cy="40" r="6"/><circle cx="150" cy="80" r="4"/><circle cx="220" cy="30" r="7"/><circle cx="310" cy="60" r="4"/><circle cx="120" cy="110" r="5"/></g></svg>
   </div>
 </section>
+
+<script>
+(function () {
+  var f = document.getElementById('c-form');
+  if (!f) return;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = f.name.value.trim(), email = f.email.value.trim(), msg = f.message.value.trim();
+    var body = (msg ? msg + '\n\n' : '') + name + '\n' + email;
+    window.location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Message from ' + name) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
