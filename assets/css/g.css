@@ -226,7 +226,11 @@ a.h-pill:hover { border-color: var(--g-ink); }
     radial-gradient(150% 90% at 50% 125%, rgba(163,58,74,.6) 0%, rgba(122,31,46,0) 78%),
     linear-gradient(180deg, #14040A 0%, #2A0912 100%); }
 .c-band-lines { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 1px, transparent 1px 5px); pointer-events: none; }
-.c-band-horizon { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+/* True circles: huge radius so only a gentle arc shows; the top of each sits where the old arcs were. */
+.c-band-orbit { position: absolute; left: 74%; aspect-ratio: 1 / 1; border-radius: 50%; border: 1px solid rgba(248, 217, 210, .38); transform: translateX(-50%); pointer-events: none; }
+.c-band-orbit-1 { width: 1800px; top: 223px; }
+.c-band-orbit-2 { width: 1500px; top: 284px; border-color: rgba(248, 217, 210, .22); }
+.c-band-orbit-3 { width: 2200px; top: 150px; border: 1px dashed rgba(248, 217, 210, .12); }
 .c-band-spark { position: absolute; pointer-events: none; }
 .c-band-spark-1 { width: 18px; right: 22%; top: 22%; opacity: .85; }
 .c-band-spark-2 { width: 10px; right: 9%; top: 46%; opacity: .6; }
@@ -337,6 +341,10 @@ a.h-pill:hover { border-color: var(--g-ink); }
   .j-apply { padding: 32px 20px; }
   .c-mail-in { padding-block: 64px 56px; }
   .c-form-row { grid-template-columns: minmax(0, 1fr); }
+  .c-band-coords { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .c-band-coords div + div { border-left: 0; }
+  .c-band-coords div:nth-child(even) { border-left: 1px solid rgba(251,248,243,.16); }
+  .c-band-coords div:nth-child(n+3) { border-top: 1px solid rgba(251,248,243,.16); }
 }
 
 /* ---------- People: clickable cards ---------- */

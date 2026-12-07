@@ -65,7 +65,9 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
 
 <section class="c-band">
   <span class="c-band-lines" aria-hidden="true"></span>
-  <svg class="c-band-horizon" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#F8D9D2"><ellipse cx="740" cy="470" rx="520" ry="250" stroke-opacity=".38"/><ellipse cx="740" cy="470" rx="400" ry="190" stroke-opacity=".22"/><ellipse cx="740" cy="470" rx="660" ry="320" stroke-opacity=".12" stroke-dasharray="2 10"/></g></svg>
+  <span class="c-band-orbit c-band-orbit-1" aria-hidden="true"></span>
+  <span class="c-band-orbit c-band-orbit-2" aria-hidden="true"></span>
+  <span class="c-band-orbit c-band-orbit-3" aria-hidden="true"></span>
   <svg class="c-band-spark c-band-spark-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.8 16.2 11.4 24 12 16.2 12.6 12.6 16.2 12 24 11.4 16.2 7.8 12.6 0 12 7.8 11.4 11.4 7.8 12 0Z" fill="#FBF8F3"/></svg>
   <svg class="c-band-spark c-band-spark-2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.8 16.2 11.4 24 12 16.2 12.6 12.6 16.2 12 24 11.4 16.2 7.8 12.6 0 12 7.8 11.4 11.4 7.8 12 0Z" fill="#F8D9D2"/></svg>
   <span class="j-grain" aria-hidden="true"></span>
@@ -73,12 +75,13 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
     <div class="c-band-text">
       <span class="c-band-label">Find us</span>
       <h2>{{ p.lab_name }}</h2>
-      <p>{{ p.department }}, {{ p.institute }}, {{ p.address }}</p>
+      <p>Room {{ p.lab_room }}, {{ p.lab_building }}, {{ p.institute }}, {{ p.address }}</p>
     </div>
     <dl class="c-band-coords">
       <div><dt>Latitude</dt><dd>12.99° N</dd></div>
       <div><dt>Longitude</dt><dd>80.23° E</dd></div>
-      <div><dt>Room</dt><dd>{{ p.office }}</dd></div>
+      <div><dt>Building</dt><dd>{{ p.lab_building }}</dd></div>
+      <div><dt>Room</dt><dd>{{ p.lab_room }}</dd></div>
     </dl>
   </div>
 </section>

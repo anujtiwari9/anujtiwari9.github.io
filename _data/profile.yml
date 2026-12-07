@@ -8,6 +8,8 @@ address: "Chennai 600036, India"
 
 lab_name: "Distributed Intelligence & Robotics Lab"
 lab_short: "DIRo Lab"
+lab_room: "223"          # the lab itself (shown in the Contact page address band); "office" below is the professor's office
+lab_building: "NAC 2"
 
 email: "anujt@iitm.ac.in"
 phone: "+91 44 2257 4659"
