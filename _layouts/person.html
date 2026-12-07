@@ -28,6 +28,7 @@ layout: g
       <div><dt>Since</dt><dd>{{ m.years | remove: "–" | default: "—" }}</dd></div>
       <div><dt>Lab</dt><dd>{{ p.lab_name }}, IIT Madras</dd></div>
       <div><dt>Advisor</dt><dd><a href="{{ '/people/' | relative_url }}">Dr {{ p.name }}</a></dd></div>
+      {% if m.co_advisor %}<div><dt>Co-advisor</dt><dd>Dr {{ m.co_advisor }}</dd></div>{% endif %}
     </dl>
   </div>
 </section>

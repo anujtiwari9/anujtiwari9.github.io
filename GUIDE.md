@@ -70,7 +70,7 @@ Open `_data/publications.yml`. Find the right section (preprints, journal, confe
 Put `**` around your name so it appears in bold. The `themes` line lists the paper under that research theme on the Research page.
 
 ### Add a team member
-Open `_data/team.yml`, find the right group (for example "Ph.D. scholars"), and paste inside its `members:` list. Every person has the same six lines; leave any you don't have as `""`:
+Open `_data/team.yml`, find the right group (for example "Ph.D. Scholars"), and paste inside its `members:` list. Every person has the same six lines; leave any you don't have as `""`:
 ```yaml
     - name: "New Student"
       short_bio: "Researching <topic>."

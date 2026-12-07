@@ -16,12 +16,13 @@
 #              shown as "Projects" on their page; leave as [] when none
 #   themes:    related lab research areas, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
 #              shown as "Related projects"
+#   co_advisor: optional, co-advisor's name without "Dr" (e.g. "Aritra Pal"); shown next to the advisor on their page
 #   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
 # Each group has a "short" label used on the buttons at the top of the People page.
 
-- group: "Ph.D. scholars"
+- group: "Ph.D. Scholars"
   short: "Ph.D."
   members:
     - name: "Suman Midda"
@@ -71,6 +72,7 @@
       interests: ["Contact-rich manipulation", "Imitation learning", "Classical control", "Modern robotics"]
       projects: []
       themes: [manipulation]
+      co_advisor: "Aritra Pal"
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
       short_bio: "Member of the Distributed Intelligence & Robotics Lab."
