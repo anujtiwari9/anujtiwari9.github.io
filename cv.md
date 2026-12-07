@@ -4,7 +4,6 @@ title: Curriculum Vitae
 description: "Curriculum vitae of Dr Anuj K. Tiwari, Assistant Professor of Mechanical Engineering at IIT Madras and head of the DIRo Lab."
 permalink: /cv/
 eyebrow: "Anuj K. Tiwari"
-lede: "Appointments, funding, publications, students and teaching in one place. This page is plain Markdown: edit it directly."
 ---
 
 
