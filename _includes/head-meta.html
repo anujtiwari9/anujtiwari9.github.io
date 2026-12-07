@@ -1,0 +1,21 @@
+{%- comment -%}Title, description, icons and link-preview tags, shared by every layout.{%- endcomment -%}
+{%- capture meta_title -%}{% if page.title and page.url != "/" %}{{ page.title }} | {% endif %}{{ site.title }}{%- endcapture -%}
+{%- assign meta_desc = page.description | default: page.lede -%}
+{%- if page.person -%}{%- for g in site.data.team -%}{%- for x in g.members -%}{%- if x.name == page.person -%}{%- capture meta_desc -%}{{ x.name }}, {{ x.program | default: g.group }} at the DIRo Lab, IIT Madras. {{ x.short_bio }}{%- endcapture -%}{%- endif -%}{%- endfor -%}{%- endfor -%}{%- endif -%}
+{%- assign meta_desc = meta_desc | default: site.description | strip_html | strip_newlines -%}
+  <title>{{ meta_title | escape }}</title>
+  <meta name="description" content="{{ meta_desc | escape }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <meta name="theme-color" content="#FBF8F3">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ meta_title | escape }}">
+  <meta property="og:description" content="{{ meta_desc | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-image.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DIRo Lab, Distributed Intelligence &amp; Robotics Lab, IIT Madras">
+  <meta name="twitter:card" content="summary_large_image">

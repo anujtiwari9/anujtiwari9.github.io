@@ -211,7 +211,7 @@ Choices: `maroon` (default), `navy`, `teal`, `forest`, `charcoal`. Each is white
 **Fonts.** The site uses one font, Inter. To change it, replace the font name in the Google Fonts link in `_layouts/default.html` and in the `--font` line at the top of `style.css`.
 
 ### Change the logo
-The header shows the DIRo mark (`assets/img/logo-mark.png`) and the text "DIRo Lab" (from `lab_short` in `_data/profile.yml`). The full logo with the lab name is saved as `assets/img/logo-full.svg` if you want to use it elsewhere. To replace the mark, upload a new image with the same file name, ideally a PNG with a transparent background, about 200 pixels tall.
+The header shows the full logo (`assets/img/logo-full.svg`); the white version (`assets/img/logo-full-white.svg`) sits on the dark band of the Contact page. The browser-tab icon is `favicon.ico` and `assets/img/favicon-32.png` (with `apple-touch-icon.png` for phones), and the picture shown when a link to the site is shared is `assets/img/og-image.jpg` (1200 × 630 pixels). To change any of them, replace the file with one of the same name and size.
 
 ### Home page headline and buttons
 Open `index.html`. The headline is the lab name from `lab_name` in `_data/profile.yml`. The sentence under it is the paragraph with `class="lede"` in `index.html`; change only the words, not the `<` `>` tags.

@@ -5,7 +5,7 @@ lang: en
 
 # For a user site (repo named <username>.github.io) leave both of these empty.
 # For a project site (any other repo name) set baseurl to "/<repo-name>".
-url: ""
+url: "https://anujtiwari9.github.io"   # used for link previews (og:image needs a full address)
 baseurl: ""
 
 # Colour scheme: maroon | navy | teal | forest | charcoal
