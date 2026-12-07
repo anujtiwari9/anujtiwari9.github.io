@@ -16,7 +16,7 @@
 #              shown as "Projects" on their page; leave as [] when none
 #   themes:    related lab research areas, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
 #              shown as "Related projects"
-#   co_advisor: optional, co-advisor's name without "Dr" (e.g. "Aritra Pal"); shown next to the advisor on their page
+#   co_advisor: optional, Co-PI's name without "Dr" (e.g. "Aritra Pal"); shown under the advisor on their page
 #   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
