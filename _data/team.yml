@@ -16,7 +16,7 @@
 #              shown as "Projects" on their page; leave as [] when none
 #   themes:    related lab research areas, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
 #              shown as "Related projects"
-#   joint_degree: optional, for a joint degree with another university; shown as a badge on their card and a block on their page
+#   joint_degree: optional, for a joint degree with another university; shown on their page
 #                joint_degree:
 #                  name: "Deakin University"
 #                  logo: "/assets/img/partners/deakin.png"   (empty shows the name only)

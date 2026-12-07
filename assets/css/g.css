@@ -417,8 +417,6 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .pp-joint-text b { font-weight: 600; font-size: 16px; }
 .pp-joint .pp-go { position: static; flex-shrink: 0; }
 .pp-joint:hover .pp-go { transform: translateX(3px); }
-.p-joint { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding: 4px 12px 4px 8px; border-radius: 999px; background: var(--g-sand-card); white-space: nowrap; color: var(--g-burgundy); font-size: 12px; font-weight: 600; }
-.p-joint img { display: block; height: 22px; width: auto; }
 
 .pp-research { position: relative; overflow: hidden; background: var(--g-band); color: var(--g-page); }
 .pp-research-dots { left: -6%; bottom: -30%; width: 34%; height: 90%; color: rgba(239, 217, 184, .45); }
