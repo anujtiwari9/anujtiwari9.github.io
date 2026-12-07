@@ -341,10 +341,8 @@ a.h-pill:hover { border-color: var(--g-ink); }
   .j-apply { padding: 32px 20px; }
   .c-mail-in { padding-block: 64px 56px; }
   .c-form-row { grid-template-columns: minmax(0, 1fr); }
-  .c-band-coords { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
-  .c-band-coords div + div { border-left: 0; }
-  .c-band-coords div:nth-child(even) { border-left: 1px solid rgba(251,248,243,.16); }
-  .c-band-coords div:nth-child(n+3) { border-top: 1px solid rgba(251,248,243,.16); }
+  .c-band-coords div:nth-child(-n+2) { display: none; }
+  .c-band-coords div:nth-child(3) { border-left: 0; }
 }
 
 /* ---------- People: clickable cards ---------- */
