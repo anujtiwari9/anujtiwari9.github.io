@@ -1,0 +1,7 @@
+<div class="pb-pat">
+  <div>
+    <span class="pb-pat-t">{{ include.p.title }}</span>
+    <span class="pb-pat-n">{{ include.p.venue | replace: " (granted)", "" | replace: " (granted ", " (" }}</span>
+  </div>
+  <span class="pb-st{% if include.granted %} on{% endif %}">{% if include.granted %}Granted{% else %}Application{% endif %}</span>
+</div>

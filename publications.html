@@ -1,32 +1,55 @@
 ---
-layout: page
+layout: g
 title: Publications
 description: "Journal papers, conference papers, preprints and patents from the DIRo Lab and Dr Anuj K. Tiwari, IIT Madras."
 permalink: /publications/
-eyebrow: "Papers and patents"
-lede: "Journal papers, conference papers, preprints and patents. Newest first within each group."
 ---
-{% assign types = "preprint,journal,conference,patent" | split: "," %}
+{% comment %}Publications page. Every entry comes from _data/publications.yml. Papers are grouped by year; patents are listed at the end.{% endcomment %}
+{% assign papers = site.data.publications | where_exp: "x", "x.type != 'patent'" %}
+{% assign patents = site.data.publications | where: "type", "patent" %}
+{% assign n_j = papers | where: "type", "journal" | size %}
+{% assign n_c = papers | where: "type", "conference" | size %}
+{% assign n_p = papers | where: "type", "preprint" | size %}
+{% assign years = papers | group_by: "year" | sort: "name" | reverse %}
+{% assign order = "journal,preprint,conference" | split: "," %}
 
-<ul class="jump">
-  {% for ty in types %}
-  {% assign items = site.data.publications | where: "type", ty %}
-  {% if items.size > 0 %}
-  <li><a href="#{{ ty }}">
-    {% case ty %}{% when "preprint" %}Preprints{% when "journal" %}Journal papers{% when "conference" %}Conference papers{% when "patent" %}Patents{% endcase %}
-    ({{ items.size }})</a></li>
-  {% endif %}
+<section class="g-in p-hero">
+  <div class="p-hero-main">
+    <h1 class="pb-rise">Publications.</h1>
+  </div>
+</section>
+
+<section class="g-in pb-list">
+  <div class="pb-flt pb-rise" role="radiogroup" aria-label="Filter by type" style="animation-delay:.2s">
+    <input type="radio" name="pb-type" id="pb-all" checked><label for="pb-all">All <b>{{ papers.size }}</b></label>
+    <input type="radio" name="pb-type" id="pb-journal"><label for="pb-journal">Journal <b>{{ n_j }}</b></label>
+    <input type="radio" name="pb-type" id="pb-conference"><label for="pb-conference">Conference <b>{{ n_c }}</b></label>
+    {% if n_p > 0 %}<input type="radio" name="pb-type" id="pb-preprint"><label for="pb-preprint">Preprint <b>{{ n_p }}</b></label>{% endif %}
+  </div>
+  <div class="pb-rule"></div>
+
+  {% for y in years %}
+  <div class="pb-yr pb-rise" style="animation-delay:{{ forloop.index0 | times: 0.06 | plus: 0.28 }}s">
+    <span class="pb-yr-n">{{ y.name }}</span>
+    <div class="pb-items">
+      {% for ty in order %}{% assign items = y.items | where: "type", ty %}{% for p in items %}
+      {% if p.doi and p.doi != "" %}{% assign href = "https://doi.org/" | append: p.doi %}{% elsif p.link and p.link != "" %}{% assign href = p.link %}{% else %}{% assign href = nil %}{% endif %}
+      {% if href %}<a class="pb-pub" data-t="{{ p.type }}" href="{{ href }}" target="_blank" rel="noopener">{% else %}<div class="pb-pub" data-t="{{ p.type }}">{% endif %}
+        <div class="pb-meta">{% if p.featured %}<span class="pb-dot" title="Selected work"></span>{% endif %}<span>{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% else %}Preprint{% endcase %}</span><span class="pb-sep">/</span><span class="pb-venue">{{ p.venue }}</span></div>
+        <span class="pb-t">{{ p.title }}</span>
+        {% if p.authors and p.authors != "" %}<span class="pb-au">{{ p.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}
+        {% if href %}<span class="pb-go" aria-hidden="true">→</span>{% endif %}
+      {% if href %}</a>{% else %}</div>{% endif %}
+      {% endfor %}{% endfor %}
+    </div>
+  </div>
   {% endfor %}
-</ul>
+</section>
 
-{% for ty in types %}
-{% assign items = site.data.publications | where: "type", ty %}
-{% if items.size > 0 %}
-<h2 id="{{ ty }}">{% case ty %}{% when "preprint" %}Preprints{% when "journal" %}Journal papers{% when "conference" %}Refereed conference papers{% when "patent" %}Patents{% endcase %}</h2>
-<ul class="pubs">
-  {% for p in items %}{% include pub.html p=p %}{% endfor %}
-</ul>
-{% endif %}
-{% endfor %}
-
-<p>Full citation counts and profiles: see the links in the footer.</p>
+<section class="g-in pb-pats">
+  <h2>Patents</h2>
+  <div>
+    {% for p in patents %}{% if p.venue contains "granted" %}{% include pb-patent.html p=p granted=true %}{% endif %}{% endfor %}
+    {% for p in patents %}{% unless p.venue contains "granted" %}{% include pb-patent.html p=p granted=false %}{% endunless %}{% endfor %}
+  </div>
+</section>
