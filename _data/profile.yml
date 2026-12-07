@@ -9,11 +9,12 @@ address: "Chennai 600036, India"
 lab_name: "Distributed Intelligence & Robotics Lab"
 lab_short: "DIRo Lab"
 lab_room: "223"          # the lab itself (shown in the Contact page address band); "office" below is the professor's office
-lab_building: "NAC 2"
+lab_building: "New Academic Complex 2"
 
 email: "anujt@iitm.ac.in"
 phone: "+91 44 2257 4659"
 office: "MES 102"
+office_building: "Ranganathan Building"   # building of the office above; used for the Directions link on the Contact page
 
 # Optional: put a photo at assets/img/profile.jpg and set photo to "/assets/img/profile.jpg"
 photo: "/assets/img/AnujPic_2023_v1.jpeg"
