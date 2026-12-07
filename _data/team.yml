@@ -20,7 +20,7 @@
 #                joint_degree:
 #                  name: "Deakin University"
 #                  logo: "/assets/img/partners/deakin.png"   (empty shows the name only)
-#                  link: "https://www.deakin.edu.au"
+#                  link: "https://ge.iitm.ac.in/iitmdu"
 #   co_advisor: optional, Co-PI's name without "Dr" (e.g. "Aritra Pal"); shown under the advisor on their page
 #   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
@@ -65,7 +65,7 @@
       joint_degree:
         name: "Deakin University"
         logo: "/assets/img/partners/deakin.png"
-        link: "https://www.deakin.edu.au"
+        link: "https://ge.iitm.ac.in/iitmdu"
       interests: []
       projects: []
       themes: []
