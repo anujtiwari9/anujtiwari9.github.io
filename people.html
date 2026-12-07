@@ -75,6 +75,7 @@ description: "Faculty, students and alumni of the Distributed Intelligence & Rob
             {% if m.linkedin != "" %}<a class="p-li" href="{{ m.linkedin }}" target="_blank" rel="noopener" aria-label="{{ m.name }} on LinkedIn" title="LinkedIn">{{ li_icon }}</a>{% endif %}
           </div>
           <p>{{ m.short_bio | default: m.bio }}</p>
+          {% if m.joint_degree %}<span class="p-joint">{% if m.joint_degree.logo != "" %}<img src="{{ m.joint_degree.logo | relative_url }}" alt="" height="18">{% endif %}Joint Ph.D. with {{ m.joint_degree.name }}</span>{% endif %}
         </div>
       </article>
       {% endfor %}

@@ -16,6 +16,11 @@
 #              shown as "Projects" on their page; leave as [] when none
 #   themes:    related lab research areas, using the ids in _data/research.yml: manipulation, coordination, warehouses, networks
 #              shown as "Related projects"
+#   joint_degree: optional, for a joint degree with another university; shown as a badge on their card and a block on their page
+#                joint_degree:
+#                  name: "Deakin University"
+#                  logo: "/assets/img/partners/deakin.png"   (empty shows the name only)
+#                  link: "https://www.deakin.edu.au"
 #   co_advisor: optional, Co-PI's name without "Dr" (e.g. "Aritra Pal"); shown under the advisor on their page
 #   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
@@ -32,7 +37,7 @@
       linkedin: ""
       years: "2024–"
       email: ""
-      program: ""
+      program: "Ph.D., Mechanical Engineering"
       interests: []
       projects: []
       themes: []
@@ -44,7 +49,7 @@
       linkedin: ""
       years: "2024–"
       email: ""
-      program: ""
+      program: "Ph.D., Mechanical Engineering"
       interests: []
       projects: []
       themes: []
@@ -56,7 +61,11 @@
       linkedin: ""
       years: "2024–"
       email: ""
-      program: ""
+      program: "Ph.D., Mechanical Engineering"
+      joint_degree:
+        name: "Deakin University"
+        logo: ""
+        link: "https://www.deakin.edu.au"
       interests: []
       projects: []
       themes: []
@@ -68,7 +77,7 @@
       linkedin: "https://www.linkedin.com/in/sobia-shafi-74032a139/"
       years: ""
       email: "id25d018@smail.iitm.ac.in"
-      program: "Ph.D."
+      program: "Ph.D., School of Interdisciplinary Studies (SIDiS)"
       interests: ["Contact-rich manipulation", "Imitation learning", "Classical control", "Modern robotics"]
       projects: []
       themes: [manipulation]
@@ -81,7 +90,7 @@
       linkedin: ""
       years: ""
       email: ""
-      program: ""
+      program: "Ph.D., Mechanical Engineering"
       interests: []
       projects: []
       themes: []
