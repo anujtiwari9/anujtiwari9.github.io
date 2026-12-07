@@ -44,7 +44,7 @@
       themes: [networks]
       pub_name: "S. Midda"
     - name: "Atish Dehury"
-      short_bio: "Researching force control in robot-assisted incremental forming."
+      short_bio: "Force control in robot-assisted incremental forming."
       bio: ""
       photo: ""
       linkedin: ""
@@ -56,7 +56,7 @@
       themes: []
       pub_name: ""
     - name: "Shriman Keshri"
-      short_bio: "Works with multi-agent reinforcement learning for autonomous warehouses."
+      short_bio: "multi-agent reinforcement learning for autonomous warehouses."
       bio: ""
       photo: "/assets/img/team/shriman-keshri.jpg"
       linkedin: "https://www.linkedin.com/in/shrimansoft/"
@@ -72,8 +72,8 @@
       themes: []
       pub_name: ""
     - name: "Sobia Shafi"
-      short_bio: "Working on contact-rich robotic manipulation using imitation learning."
-      bio: "Sobia Shafi is a Ph.D. scholar in the Distributed Intelligence & Robotics Lab. She focuses on contact-rich robotic manipulation using imitation learning. Her interests lie at the intersection of classical control and modern robotics."
+      short_bio: "contact-rich robotic manipulation using imitation learning."
+      bio: "She focuses on contact-rich robotic manipulation using imitation learning. Her interests lie at the intersection of classical control and modern robotics."
       photo: "/assets/img/team/sobia-shafi.jpg"
       linkedin: "https://www.linkedin.com/in/sobia-shafi-74032a139/"
       years: "2026–"
@@ -86,7 +86,7 @@
       co_advisor: "Aritra Pal"
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
-      short_bio: "Working on bio-inspired swarm robotics: mathematical modelling of collective flocking, swarm fragmentation and regrouping."
+      short_bio: "bio-inspired swarm robotics: mathematical modelling of collective flocking, swarm fragmentation and regrouping."
       bio: ""
       photo: "/assets/img/team/asmita-chakraborty.jpg"
       linkedin: "https://www.linkedin.com/in/asmitachakraborty"
@@ -103,7 +103,7 @@
   short: "M.S."
   members:
     - name: "Shivansh Agarwal"
-      short_bio: "working on decentralised coordination of drone teams: formation control and navigation without a central controller."
+      short_bio: "decentralised coordination of drone teams: formation control and navigation without a central controller."
       bio: "I am pursuing my M.S. in Mechanical Engineering at IIT Madras, where I work at the Distributed Intelligence and Robotics (DIRo) Lab. My research focuses on developing ways for a group of drones to work together, move in desired formations, and reach their destinations without relying on a single central controller. I use mathematics and computer simulations to understand how these drones can coordinate with one another reliably and efficiently. I am particularly interested in autonomous robots, swarm robotics, and developing intelligent robotic systems that can solve real-world problems through teamwork."
       photo: "/assets/img/team/shivansh-agarwal.jpg"
       linkedin: "https://www.linkedin.com/in/shivanshagarwal"
@@ -115,7 +115,7 @@
       themes: [coordination, networks]
       pub_name: "S. Agarwal"
     - name: "Aryan Duge"
-      short_bio: "Working on informative path planning for radio map estimation and data-driven control for contact-implicit tasks."
+      short_bio: "informative path planning for radio map estimation and data-driven control for contact-implicit tasks."
       bio: "Aryan Duge joined the Distributed Intelligence & Robotics Lab in January 2026 as an M.S. by Research scholar in Mechanical Engineering. Aryan works on informative path planning for radio map estimation, and on data-driven control for contact-implicit tasks."
       photo: "/assets/img/team/aryan-duge.jpg"
       linkedin: "https://www.linkedin.com/in/aryan-duge-51b049249"
