@@ -31,17 +31,17 @@
   short: "Ph.D."
   members:
     - name: "Suman Midda"
-      short_bio: "Researching safe reinforcement learning for autonomous driving."
-      bio: ""
+      short_bio: "Researching safe reinforcement learning for autonomous robotic systems, combining control barrier functions with learned policies."
+      bio: "Suman Midda is a Direct Ph.D. (M.S. + Ph.D.) scholar in the Distributed Intelligence & Robotics Lab. His research aims to make reinforcement learning reliable enough for real-world deployment by layering control-theoretic safety and stability guarantees, such as control barrier and control Lyapunov functions, over learned policies, with applications in autonomous driving and connected vehicles. Before joining IIT Madras in 2024, he was a Junior Research Fellow at IIT (ISM) Dhanbad, working on sensing and cyber-physical systems for mine safety. He holds a B.Tech. in Civil Engineering and a postgraduate diploma in statistical methods and analytics from the Indian Statistical Institute, Kolkata."
       photo: "/assets/img/team/suman-midda.jpg"
       linkedin: "https://www.linkedin.com/in/suman-midda-39388b148/"
       years: "2024–"
       email: "me24d300@smail.iitm.ac.in"
-      program: "Ph.D., Mechanical Engineering"
-      interests: []
+      program: "Direct Ph.D. (M.S. + Ph.D.), Mechanical Engineering"
+      interests: ["Safe reinforcement learning", "Control barrier functions", "Control Lyapunov functions", "Learning-based control", "Autonomous driving", "Motion planning"]
       projects: []
-      themes: []
-      pub_name: ""
+      themes: [networks]
+      pub_name: "S. Midda"
     - name: "Atish Dehury"
       short_bio: "Researching force control in robot-assisted incremental forming."
       bio: ""
