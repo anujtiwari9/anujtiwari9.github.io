@@ -336,6 +336,7 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .pp-lede { margin: 0; font-size: 18px; line-height: 1.6; color: #4A413B; max-width: 620px; }
 .pp-icons { display: flex; gap: 10px; }
 .pp-facts { max-width: 620px; }
+.pp-facts .pp-co { margin-top: 12px; }
 
 .pp-research { position: relative; overflow: hidden; background: var(--g-band); color: var(--g-page); }
 .pp-research-dots { left: -6%; bottom: -30%; width: 34%; height: 90%; color: rgba(239, 217, 184, .45); }
