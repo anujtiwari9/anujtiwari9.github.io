@@ -239,6 +239,7 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .c-band-text { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
 .c-band-label { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #E8A3A0; }
 .g .c-band-text h2 { margin: 0; font-size: clamp(32px, 4.4vw, 56px); line-height: 1.04; font-weight: 500; letter-spacing: -.03em; color: var(--g-page); }
+.c-band-logo img { display: block; height: clamp(56px, 6vw, 80px); width: auto; max-width: 100%; }
 .c-band-text p { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(251,248,243,.8); }
 .c-band-coords { margin: 0; display: flex; gap: 0; border: 1px solid rgba(251,248,243,.22); border-radius: 12px; background: rgba(20,4,10,.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .c-band-coords div { padding: 14px 20px; display: flex; flex-direction: column; gap: 4px; }
