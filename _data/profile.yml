@@ -39,3 +39,60 @@ bio: >-
   Washington, Seattle, and held research positions at the Boeing Advanced Research Center and
   Mitsubishi Electric Research Laboratories before joining IIT Madras in 2023. He is a recipient
   of the ANRF PM Early Career Research Grant (2025–28).
+
+# ---------- Professor page (/people/anuj-k-tiwari/) ----------
+# Shorter photo for that page (4:5 crop).
+page_photo: "/assets/img/anuj-tiwari.jpg"
+
+# Third-person summary under the name.
+lede: "Dr Tiwari works on networked dynamical systems, control and robotics, developing theory for decentralised multi-agent systems and putting it to work in robot teams, manufacturing and autonomous vehicles."
+
+# Career timeline, oldest first. The last entry is shown as the current position.
+# fill: true makes the logo fill its circle (for logos on a coloured background).
+career:
+  - years: "2013–17"
+    role: "B.Tech., Civil Engineering"
+    place: "Indian Institute of Technology Guwahati"
+    logo: "/assets/img/partners/iit-guwahati.png"
+  - years: "2017–22"
+    role: "Ph.D., Mechanical Engineering"
+    place: "University of Washington, Seattle. Advisor: Prof. Santosh Devasia"
+    logo: "/assets/img/partners/uw.png"
+  - years: "2022"
+    role: "Research Intern"
+    place: "Mitsubishi Electric Research Laboratories, Cambridge, MA"
+    logo: "/assets/img/partners/merl.png"
+  - years: "2022–23"
+    role: "Postdoctoral Scholar"
+    place: "Boeing Advanced Research Center, University of Washington"
+    logo: "/assets/img/partners/boeing-arc.png"
+    fill: true
+  - years: "2023–"
+    role: "Assistant Professor"
+    place: "Department of Mechanical Engineering, IIT Madras"
+    logo: "/assets/img/iitm-crest.png"
+
+# Grants. The first one is shown as the large burgundy card.
+grants:
+  - funder: "ANRF"
+    years: "2025–28"
+    title: "Prime Minister Early Career Research Grant"
+    body: "Anusandhan National Research Foundation, Government of India"
+    logo: "/assets/img/partners/anrf.png"
+  - funder: "IIT Tirupati TIH"
+    years: "2025–26"
+    title: "Technology Development Grant"
+    body: "Technology Innovation Hub, IIT Tirupati"
+    logo: "/assets/img/partners/iit-tirupati-tih.png"
+  - funder: "ISRO"
+    years: "2025–"
+    title: "Space Technology Cell"
+    body: "Indian Space Research Organisation"
+    logo: "/assets/img/partners/isro.png"
+
+# Industry collaborations, shown as strips under the grants.
+collaborations:
+  - partner: "Caterpillar Inc."
+    title: "Vision-based robotic manipulation"
+    text: "Joint research project with Caterpillar on camera-guided robotic manipulation."
+    logo: "/assets/img/partners/caterpillar.png"
