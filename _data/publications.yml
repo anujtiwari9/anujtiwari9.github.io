@@ -98,6 +98,19 @@
   doi: "10.1088/1361-665X/aa7220"
 
 # ---------- Refereed conference papers ----------
+# TODO: confirm the full author lists for the two Midda papers below.
+- type: conference
+  year: 2026
+  title: "Influence-aware control barrier functions for safety-critical connected vehicle systems under limited V2V communication"
+  authors: "S. Midda, **A. Tiwari**"
+  venue: "12th Indian Control Conference (ICC), IEEE (accepted)"
+  themes: [networks]
+- type: conference
+  year: 2025
+  title: "Target tracking using motion camouflage constraint functions"
+  authors: "S. Midda"
+  venue: "11th Indian Control Conference (ICC), IEEE"
+  themes: []
 - type: conference
   year: 2025
   title: "Enhancement of position accuracy of an industrial robot through a combination of kinematic calibration and machine learning"

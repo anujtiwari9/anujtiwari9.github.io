@@ -77,6 +77,7 @@ Networked control systems, advanced composite manufacturing, cyber-physical syst
 
 <!-- Format: 1. Authors. Title. *Conference*, Year. -->
 
+1. S. Midda, **A. Tiwari**. Influence-aware control barrier functions for safety-critical connected vehicle systems under limited V2V communication. *12th Indian Control Conference*, 2026 (accepted).
 1. Enhancement of position accuracy of an industrial robot through a combination of kinematic calibration and machine learning. *AIR 2025 (Advances in Robotics), 7th International Conference of The Robotics Society*, 2025.
 1. P. Advaith, **A. Tiwari**. Battery-aware hierarchical task allocation in multi-robot systems for intelligent warehouse control. *10th Indian Control Conference*, IISER Bhopal, 2024.
 1. S. R. Palwai, S. Bharti, **A. K. Tiwari**, H. Krishnaswamy. A novel method to design preform shape for robo-forming. *10th International Conference on Control, Decision and Information Technologies*, 2024.
