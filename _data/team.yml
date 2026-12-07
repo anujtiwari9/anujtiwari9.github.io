@@ -114,9 +114,9 @@
       projects: []
       themes: [coordination, networks]
       pub_name: "S. Agarwal"
-    - name: "Aryan Duge"
+    - name: "Aryan Soniya Duge (Parees)"
       short_bio: "informative path planning for radio map estimation and data-driven control for contact-implicit tasks."
-      bio: "Aryan Duge joined the Distributed Intelligence & Robotics Lab in January 2026 as an M.S. by Research scholar in Mechanical Engineering. Aryan works on informative path planning for radio map estimation, and on data-driven control for contact-implicit tasks."
+      bio: "Aryan Soniya Duge joined the Distributed Intelligence & Robotics Lab in January 2026 as an M.S. by Research scholar in Mechanical Engineering. Aryan works on informative path planning for radio map estimation, and on data-driven control for contact-implicit tasks."
       photo: "/assets/img/team/aryan-duge.jpg"
       linkedin: "https://www.linkedin.com/in/aryan-duge-51b049249"
       years: "2026–"
@@ -128,14 +128,15 @@
       themes: [manipulation]
       pub_name: ""
     - name: "Muthukumarasamy M"
-      short_bio: "M.S. scholar in the Distributed Intelligence & Robotics Lab."
-      bio: ""
-      photo: ""
-      linkedin: ""
-      years: ""
-      email: ""
-      program: ""
-      interests: []
+      short_bio: "learning-based approaches for robotics: vision-language-action models, vision-language models and reinforcement learning."
+      bio: "Muthukumarasamy M joined the Distributed Intelligence & Robotics Lab in July 2026 as an M.S. by Research scholar in Mechanical Engineering. His research interests lie in modern learning-based approaches, particularly Vision-Language-Action (VLA) models, Vision-Language Models (VLMs) and Reinforcement Learning, and their applications in robotics."
+      photo: "/assets/img/team/muthukumarasamy-m.jpg"
+      linkedin: "https://www.linkedin.com/in/muthukumarasamy-m-471482193/"
+      years: "2026–"
+      joined: "Jul 2026"
+      email: "me26s040@smail.iitm.ac.in"
+      program: "M.S. by Research, Mechanical Engineering"
+      interests: ["Vision-Language-Action models", "Vision-Language Models", "Reinforcement learning", "Robot learning"]
       projects: []
       themes: []
       pub_name: ""
