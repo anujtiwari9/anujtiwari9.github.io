@@ -141,6 +141,23 @@
       themes: []
       pub_name: ""
 
+- group: "Project Associates"
+  short: "Associates"
+  members:
+    - name: "Nihal Ahmed"
+      short_bio: "informative path planning for decentralised drone teams that search sparse environments for targets."
+      bio: "His research spans informative path planning, decentralised multi-agent coordination, and target search in sparse environments. He is also developing a digital twin that monitors the operating domain and serves as the data exchange between agents in the network."
+      photo: "/assets/img/team/nihal-ahmed.jpg"
+      linkedin: "https://www.linkedin.com/in/nihalahd/"
+      years: "2025–"
+      joined: "Nov 2025"
+      email: ""
+      program: "Project Associate, Mechanical Engineering"
+      interests: ["Informative path planning", "Multi-agent drones", "Target search", "Digital twins"]
+      projects: []
+      themes: [coordination]
+      pub_name: ""
+
 - group: "Alumni"
   short: "Alumni"
   members:
