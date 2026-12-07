@@ -32,7 +32,7 @@
   short: "Ph.D."
   members:
     - name: "Suman Midda"
-      short_bio: "Works on safe reinforcement learning for autonomous robotic systems."
+      short_bio: "safe reinforcement learning for autonomous robotic systems."
       bio: "Suman Midda is a Direct Ph.D. (M.S. + Ph.D.) scholar in the Distributed Intelligence & Robotics Lab. His research aims to make reinforcement learning reliable enough for real-world deployment by layering control-theoretic safety and stability guarantees, such as control barrier and control Lyapunov functions, over learned policies, with applications in autonomous driving and connected vehicles."
       photo: "/assets/img/team/suman-midda.jpg"
       linkedin: "https://www.linkedin.com/in/suman-midda-39388b148/"
