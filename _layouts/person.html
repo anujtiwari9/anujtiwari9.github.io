@@ -27,7 +27,7 @@ layout: g
       <div><dt>Program</dt><dd>{{ m.program | default: grp.group }}</dd></div>
       <div><dt>Since</dt><dd>{{ m.years | remove: "–" | default: "—" }}</dd></div>
       <div><dt>Lab</dt><dd>{{ p.lab_name }}, IIT Madras</dd></div>
-      <div><dt>Advisor</dt><dd><a class="pp-adv" href="{{ '/people/' | relative_url }}">Dr {{ p.name }} <span aria-hidden="true">↗</span></a></dd>{% if m.co_advisor %}<dt class="pp-co">Co-PI</dt><dd class="pp-co-name">Dr {{ m.co_advisor }}</dd>{% endif %}</div>
+      <div><dt>Advisor</dt><dd><a class="pp-adv" href="{{ '/people/' | relative_url }}">Dr {{ p.name }}<span aria-hidden="true">↗</span></a></dd>{% if m.co_advisor %}<dt class="pp-co">Co-PI</dt><dd class="pp-co-name">Dr {{ m.co_advisor }}</dd>{% endif %}</div>
     </dl>
     {% if m.joint_degree %}{% assign jd = m.joint_degree %}
     <a class="pp-joint" href="{{ jd.link }}" target="_blank" rel="noopener">
