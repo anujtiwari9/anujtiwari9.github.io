@@ -409,6 +409,10 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .pp-icons { display: flex; gap: 10px; }
 .pp-facts { max-width: 620px; }
 .pp-facts .pp-co { margin-top: 12px; }
+.g .pp-adv { text-decoration: none; }
+.pp-adv span { display: inline-block; transition: transform .2s var(--g-ease); }
+.pp-adv:hover span { transform: translate(2px, -2px); }
+.pp-co-name { color: var(--g-burgundy); font-weight: 600; }
 .g a.pp-joint { display: flex; align-items: center; gap: 16px; max-width: 620px; padding: 14px 18px; background: #fff; border: 1px solid var(--g-line); border-radius: 14px; color: var(--g-ink); text-decoration: none; }
 .g a.pp-joint:hover { border-color: var(--g-line-2); color: var(--g-ink); }
 .pp-joint-logos { display: flex; align-items: center; gap: 10px; flex-shrink: 0; color: var(--g-muted); }
