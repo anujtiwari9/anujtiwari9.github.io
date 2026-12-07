@@ -21,11 +21,11 @@
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
 # Each group has a "short" label used on the buttons at the top of the People page.
 
-- group: "Ph.D. students"
+- group: "Ph.D. scholars"
   short: "Ph.D."
   members:
     - name: "Suman Midda"
-      short_bio: "Ph.D. scholar researching safe reinforcement learning for autonomous driving."
+      short_bio: "Researching safe reinforcement learning for autonomous driving."
       bio: ""
       photo: ""
       linkedin: ""
@@ -37,7 +37,7 @@
       themes: []
       pub_name: ""
     - name: "Atish Dehury"
-      short_bio: "Ph.D. scholar researching force control in robot-assisted incremental forming."
+      short_bio: "Researching force control in robot-assisted incremental forming."
       bio: ""
       photo: ""
       linkedin: ""
@@ -49,7 +49,7 @@
       themes: []
       pub_name: ""
     - name: "Shriman Keshri"
-      short_bio: "Ph.D. scholar researching multi-agent reinforcement learning for autonomous warehouses."
+      short_bio: "Researching multi-agent reinforcement learning for autonomous warehouses."
       bio: ""
       photo: ""
       linkedin: ""
@@ -61,7 +61,7 @@
       themes: []
       pub_name: ""
     - name: "Sobia Shafi"
-      short_bio: "Ph.D. scholar working on contact-rich robotic manipulation using imitation learning."
+      short_bio: "Working on contact-rich robotic manipulation using imitation learning."
       bio: "Sobia Shafi is a Ph.D. scholar in the Distributed Intelligence & Robotics Lab. She focuses on contact-rich robotic manipulation using imitation learning. Her interests lie at the intersection of classical control and modern robotics."
       photo: "/assets/img/team/sobia-shafi.jpg"
       linkedin: "https://www.linkedin.com/in/sobia-shafi-74032a139/"
@@ -73,7 +73,7 @@
       themes: [manipulation]
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
-      short_bio: "Ph.D. scholar in the Distributed Intelligence & Robotics Lab."
+      short_bio: "Member of the Distributed Intelligence & Robotics Lab."
       bio: ""
       photo: ""
       linkedin: ""
