@@ -1,86 +1,151 @@
 ---
-layout: default
+layout: g
 title: Home
 permalink: /
 ---
-<section class="intro" aria-label="Introduction">
-  <div class="wrap">
-    <span class="eyebrow">{{ site.data.profile.department }}, IIT Madras</span>
-    <h1>{{ site.data.profile.lab_name }}</h1>
-    <p class="lede">We build learning, control and planning methods for robots that manipulate objects, work in teams and run warehouses: from contact-rich assembly to fleets of mobile robots.</p>
-    <p class="btns">
-      <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Our research</a>
-      <a class="btn btn-quiet" href="{{ '/join/' | relative_url }}">Join the lab</a>
-    </p>
+{% comment %}Home page (design G1b). Research cards come from _data/research.yml, news cards from the first three items of _data/news.yml, papers from publications marked featured.{% endcomment %}
+
+<section class="g-in hm-hero">
+  <span class="h-label hm-rise">Department of Mechanical Engineering · IIT Madras</span>
+  <h1 class="hm-rise">Distributed Intelligence &amp; Robotics Lab.</h1>
+</section>
+
+<section class="hm-photo">
+  <div class="hm-photo-frame"><img src="{{ '/assets/img/home/lab-hero.jpg' | relative_url }}" alt="Two collaborative robot arms assembling blocks on a test bench in the lab" width="1507" height="646" fetchpriority="high"></div>
+  {% include g-pixels.html tone="page" seed=2 %}
+</section>
+
+<section class="g-in hm-statement">
+  <p class="hm-lede">As robotic systems grow from a single machine to fleets of aerial and ground vehicles, centralised control becomes a bottleneck. The lab addresses this through decentralised decision-making, learning-based perception and control methods with formal safety guarantees.</p>
+  <div class="hm-lead">
+    <p>The lab is led by <b>Dr Anuj K. Tiwari</b>, Assistant Professor and Chandramouli P Early Career Chair in the Department of Mechanical Engineering.</p>
+    <a class="g-btn g-btn-primary" href="{{ '/people/' | relative_url }}">Meet the team</a>
   </div>
 </section>
 
-<section class="section wrap">
-  <div class="section-head">
-    <h2>What we work on</h2>
-    <a class="more" href="{{ '/research/' | relative_url }}">All research →</a>
-  </div>
-  <div class="cards">
-    {% for t in site.data.research %}
-    <a class="card" href="{{ '/research/' | relative_url }}#{{ t.id }}">
-      <span class="tag">{{ t.tag }}</span>
-      <h3>{{ t.title }}</h3>
-      <p>{{ t.summary }}</p>
-    </a>
-    {% endfor %}
-  </div>
+<section class="g-in hm-recog" aria-label="Recognition">
+  <span class="hm-recog-k">Recognition</span>
+  <span><b>ANRF PM Early Career Research Grant</b> · 2025–28</span>
+  <span class="hm-bar" aria-hidden="true">|</span>
+  <span><b>Chandramouli P Early Career Chair</b> · IIT Madras</span>
+  <span class="hm-bar" aria-hidden="true">|</span>
+  <span>Published in <b>PNAS</b>, <b>IEEE T-RO</b> and <b>IEEE/ASME T-Mech</b></span>
 </section>
 
-{% assign picks = "" | split: "" %}
-{% for m in site.data.gallery %}
-  {% assign ok = false %}
-  {% if m.id and m.id != "" %}{% assign ok = true %}{% endif %}
-  {% if m.src and m.src != "" %}{% assign ok = true %}{% endif %}
-  {% if m.featured and ok %}{% assign picks = picks | push: m %}{% endif %}
-{% endfor %}
-{% for t in site.data.research %}{% for m in t.media %}{% if m.home %}{% assign picks = picks | push: m %}{% endif %}{% endfor %}{% endfor %}
-{% if picks.size > 0 %}
-<section class="section wrap">
-  <div class="section-head">
-    <h2>In the lab</h2>
-    <a class="more" href="{{ '/lab/' | relative_url }}">All videos →</a>
-  </div>
-  {% include media.html items=picks %}
-</section>
-{% endif %}
-
-<section class="section wrap">
-  <div class="two">
-    <div>
-      <div class="section-head"><h2>News</h2></div>
-      <ul class="news">
-        {% for n in site.data.news limit: 5 %}
-        <li>
-          <time>{{ n.date }}</time>
-          <p>{{ n.text }}{% if n.link %} <a href="{{ n.link }}">Read</a>{% endif %}</p>
-        </li>
-        {% endfor %}
-      </ul>
+<section class="hm-focus">
+  <div class="g-in hm-focus-in">
+    <div class="hm-focus-head"><span aria-hidden="true">+</span><h2>Research Focus</h2></div>
+    <div class="hm-themes">
+      {% for t in site.data.research %}
+      <a class="hm-theme" href="{{ '/research/' | relative_url }}#{{ t.id }}">
+        <div class="hm-theme-body">
+          <span class="hm-tag">{{ t.tag }}</span>
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.summary }}</p>
+          <span class="hm-plus" aria-hidden="true">+</span>
+        </div>
+        <div class="hm-art hm-art-{{ forloop.index0 | modulo: 4 | plus: 1 }}" aria-hidden="true"></div>
+      </a>
+      {% endfor %}
     </div>
-    <div>
-      <div class="section-head">
-        <h2>Selected publications</h2>
-        <a class="more" href="{{ '/publications/' | relative_url }}">All →</a>
+    <a class="hm-chip" href="{{ '/research/' | relative_url }}">See all research ›</a>
+  </div>
+</section>
+
+<section class="g-in hm-projects">
+  <h2>Highlighted projects</h2>
+  <div class="hm-mosaic">
+    <div class="hm-m-intro">
+      <p>Selected projects that show how the lab's research is put into practice, from robotic manufacturing to large networks of autonomous agents.</p>
+      <a class="h-pill" href="{{ '/research/' | relative_url }}">All projects ›</a>
+    </div>
+    <a class="hm-m hm-m-a" href="https://doi.org/10.1007/s12289-025-01927-2" target="_blank" rel="noopener">
+      <div class="hm-m-img hm-16x9"><img src="{{ '/assets/img/home/forming.jpg' | relative_url }}" alt="Robot arm with a ball-tipped tool incrementally forming an aluminium sheet into a cone" width="1400" height="781" loading="lazy"></div>
+      <div class="hm-m-row">
+        <div class="hm-m-text"><span class="hm-tag">Robotic forming · Int. J. Material Forming 2025 · Indian patent</span><h3>Robot-Assisted Incremental Forming</h3><p>A mathematical approach to designing preform shapes for multi-stage robot-assisted forming of sheet metal, also the subject of a granted Indian patent.</p></div>
+        <span class="hm-more">Read more ›</span>
       </div>
-      <ul class="pubs compact">
-        {% assign featured = site.data.publications | where: "featured", true %}
-        {% for p in featured %}{% include pub.html p=p %}{% endfor %}
-      </ul>
+    </a>
+    <a class="hm-m hm-m-b" href="https://doi.org/10.1109/TMECH.2024.3399120" target="_blank" rel="noopener">
+      <div class="hm-m-img hm-4x3 hm-m-svg" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><path d="M70 190 C 150 120, 250 120, 330 190" fill="none" stroke="#7A1F2E" stroke-width="10" stroke-linecap="round"/><path d="M70 215 C 150 160, 250 160, 330 215" fill="none" stroke="#EFD9B8" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/><rect x="40" y="190" width="60" height="44" rx="10" fill="#C9606B"/><rect x="300" y="190" width="60" height="44" rx="10" fill="#C9606B"/><circle cx="55" cy="242" r="9" fill="#561522"/><circle cx="85" cy="242" r="9" fill="#561522"/><circle cx="315" cy="242" r="9" fill="#561522"/><circle cx="345" cy="242" r="9" fill="#561522"/></svg>
+      </div>
+      <span class="hm-tag">Multi-agent autonomy · IEEE/ASME T-Mech 2024</span>
+      <h3>Communication-Free Transport of Flexible Objects</h3>
+      <p>Decentralised controllers that allow a team of robots to carry a flexible object together without explicit communication, while limiting its deformation.</p>
+      <span class="hm-more">Read more ›</span>
+    </a>
+    <a class="hm-m hm-m-c" href="https://arxiv.org/pdf/2609.23151" target="_blank" rel="noopener">
+      <div class="hm-m-img hm-4x3"><img src="{{ '/assets/img/home/lab-arms.jpg' | relative_url }}" alt="A robot arm stacking blocks on a test bench while a second arm holds a part" width="960" height="720" loading="lazy"></div>
+      <span class="hm-tag">Robot learning · arXiv 2026</span>
+      <h3>Failure-Aware Manipulation</h3>
+      <p>Task-aware movement primitives that detect failures during contact-rich manipulation and recover from them autonomously.</p>
+      <span class="hm-more">Read more ›</span>
+    </a>
+    <a class="hm-m hm-m-d" href="https://doi.org/10.1073/pnas.2219948120" target="_blank" rel="noopener">
+      <div class="hm-m-img hm-16x9 hm-m-net" aria-hidden="true">
+        <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice"><g stroke="#FBF8F3" stroke-width="1.5" fill="none" opacity=".8"><path d="M80 250 L170 190 L260 230 L350 160 L440 200 L540 130"/><path d="M110 120 L170 190 L230 110 L350 160 L400 90 L540 130"/><path d="M230 110 L260 230 L320 300 L440 200 L500 290"/><path d="M80 250 L320 300"/></g><g fill="#FBF8F3"><circle cx="80" cy="250" r="7"/><circle cx="170" cy="190" r="9"/><circle cx="260" cy="230" r="7"/><circle cx="350" cy="160" r="11"/><circle cx="440" cy="200" r="8"/><circle cx="540" cy="130" r="9"/><circle cx="110" cy="120" r="6"/><circle cx="230" cy="110" r="8"/><circle cx="400" cy="90" r="6"/><circle cx="320" cy="300" r="8"/><circle cx="500" cy="290" r="6"/></g><circle cx="350" cy="160" r="26" fill="none" stroke="#FBF8F3" stroke-width="1" opacity=".6"/></svg>
+      </div>
+      <div class="hm-m-row">
+        <div class="hm-m-text"><span class="hm-tag">Multi-agent autonomy · PNAS 2023</span><h3>Information Propagation in Swarm Networks</h3><p>A method for passing information through large robot networks with low distortion while suppressing noise.</p></div>
+        <span class="hm-more">Read more ›</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="hm-news">
+  <div class="g-in hm-news-in">
+    <h2>Lab news</h2>
+    <div class="hm-news-grid">
+      {% for n in site.data.news limit: 3 %}
+      {% assign yr = n.date | split: " " | last %}
+      {% if n.link %}<a class="hm-card" href="{{ n.link }}" target="_blank" rel="noopener">{% else %}<div class="hm-card">{% endif %}
+        <span class="hm-card-bg hm-card-bg-{{ forloop.index0 | modulo: 3 | plus: 1 }}" aria-hidden="true"></span>
+        <span class="hm-card-shade" aria-hidden="true"></span>
+        <div class="hm-card-body">
+          <h3>{{ n.title | default: n.text }}</h3>
+          <div class="hm-card-meta">
+            <span class="hm-date"><small>{{ n.tag | default: "News" }}</small><b>{{ yr }}</b></span>
+          </div>
+        </div>
+      {% if n.link %}</a>{% else %}</div>{% endif %}
+      {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="section wrap">
-  <div class="join">
-    <div>
-      <h2>Work with us</h2>
-      <p>We are looking for students and collaborators interested in robot learning, multi-robot systems and warehouse automation, from academia and industry.</p>
+<section class="g-in hm-papers">
+  <h2>Highlighted papers</h2>
+  <div class="hm-papers-grid">
+    <p class="hm-papers-intro">A selection of the lab's recent work in robotics, control and manufacturing.</p>
+    <div class="hm-papers-list">
+      {% assign featured = site.data.publications | where: "featured", true %}
+      {% for p in featured limit: 5 %}
+      {% if p.doi and p.doi != "" %}{% assign href = "https://doi.org/" | append: p.doi %}{% else %}{% assign href = p.link %}{% endif %}
+      <a class="hm-paper" href="{{ href }}" target="_blank" rel="noopener">
+        <div class="hm-paper-v"><b>{% if p.type == "preprint" %}arXiv preprint{% else %}{{ p.venue }}{% endif %}</b><span>{{ p.year }}</span></div>
+        <div class="hm-paper-t"><span>{{ p.title }}</span><small>{{ p.authors | remove: "**" }}</small></div>
+      </a>
+      {% endfor %}
+      <a class="h-pill hm-papers-all" href="{{ '/publications/' | relative_url }}">All publications ›</a>
     </div>
-    <a class="btn btn-primary" href="{{ '/join/' | relative_url }}">See how to join</a>
+  </div>
+</section>
+
+<section class="g-in hm-join-wrap">
+  <div class="hm-join">
+    <span class="hm-join-grid" aria-hidden="true"></span>
+    <span class="hm-join-ring hm-join-ring-1" aria-hidden="true"></span>
+    <span class="hm-join-ring hm-join-ring-2" aria-hidden="true"></span>
+    <div class="hm-join-text">
+      <span class="h-label">Opportunities</span>
+      <h2>Work with us</h2>
+      <p>The lab welcomes prospective Ph.D., M.S. and dual degree students, as well as academic and industry collaborators, with interests in robot learning, multi-robot systems, autonomous warehouses and networked control.</p>
+      <div class="hm-join-btns">
+        <a class="g-btn g-btn-primary" href="{{ '/join/' | relative_url }}">See how to join</a>
+        <a class="g-btn g-btn-glass" href="{{ '/contact/' | relative_url }}">Contact us</a>
+      </div>
+    </div>
   </div>
 </section>
