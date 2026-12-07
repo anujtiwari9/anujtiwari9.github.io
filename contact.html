@@ -48,8 +48,8 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
     <div class="c-card-body">
       <span class="h-label">Office</span>
       <h2>{{ p.office }}</h2>
-      <p>{{ p.department }}<br>{{ p.institute }}<br>{{ p.address }}</p>
-      <a class="h-pill" href="https://www.google.com/maps/search/?api=1&query=Department+of+Mechanical+Engineering+IIT+Madras" target="_blank" rel="noopener">Directions <span aria-hidden="true">›</span></a>
+      <p>{{ p.office_building }}, {{ p.department }}<br>{{ p.institute }}<br>{{ p.address }}</p>
+      <a class="h-pill" href="https://www.google.com/maps/search/?api=1&amp;query={{ p.office_building | append: ' IIT Madras Chennai' | url_encode }}" target="_blank" rel="noopener">Directions <span aria-hidden="true">›</span></a>
     </div>
   </article>
   <article class="c-card">
@@ -77,12 +77,13 @@ description: "Contact the Distributed Intelligence & Robotics Lab (DIRo Lab), De
       <h2 class="c-band-logo"><img src="{{ '/assets/img/logo-full-white.svg' | relative_url }}" alt="{{ p.lab_name }}, IIT Madras" width="524" height="108"></h2>
       <p>Room {{ p.lab_room }}, {{ p.lab_building }}, {{ p.institute }}, {{ p.address }}</p>
     </div>
+    <a class="c-band-map" href="https://www.google.com/maps/search/?api=1&amp;query={{ p.lab_building | append: ' IIT Madras Chennai' | url_encode }}" target="_blank" rel="noopener" aria-label="Open {{ p.lab_building }}, IIT Madras in Google Maps">
     <dl class="c-band-coords">
-      <div><dt>Latitude</dt><dd>12.99° N</dd></div>
-      <div><dt>Longitude</dt><dd>80.23° E</dd></div>
       <div><dt>Building</dt><dd>{{ p.lab_building }}</dd></div>
       <div><dt>Room</dt><dd>{{ p.lab_room }}</dd></div>
+      <div class="c-band-go"><dt>Map</dt><dd>Open <span aria-hidden="true">↗</span></dd></div>
     </dl>
+    </a>
   </div>
 </section>
 

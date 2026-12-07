@@ -348,6 +348,12 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .c-form-btn:hover > span { transform: translateX(4px); }
 .c-band-coords div { transition: background .3s var(--g-ease); }
 .c-band-coords div:hover { background: rgba(251, 248, 243, .06); }
+.c-band-map { display: block; flex-shrink: 0; text-decoration: none; border-radius: 12px; }
+body.g a.c-band-map { color: inherit; }
+.c-band-map:hover .c-band-coords { border-color: rgba(251,248,243,.45); }
+.c-band-go dd { color: var(--g-sand); }
+.c-band-go span { display: inline-block; transition: transform .25s var(--g-ease); }
+.c-band-map:hover .c-band-go span { transform: translate(2px, -2px); }
 
 /* ---------- Entrance and scroll motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -382,8 +388,7 @@ a.h-pill:hover { border-color: var(--g-ink); }
   .j-apply { padding: 32px 20px; }
   .c-mail-in { padding-block: 64px 56px; }
   .c-form-row { grid-template-columns: minmax(0, 1fr); }
-  .c-band-coords div:nth-child(-n+2) { display: none; }
-  .c-band-coords div:nth-child(3) { border-left: 0; }
+  .c-band-coords { flex-wrap: wrap; }
 }
 
 /* ---------- People: clickable cards ---------- */
