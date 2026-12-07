@@ -33,10 +33,10 @@
     - name: "Suman Midda"
       short_bio: "Researching safe reinforcement learning for autonomous driving."
       bio: ""
-      photo: ""
-      linkedin: ""
+      photo: "/assets/img/team/suman-midda.jpg"
+      linkedin: "https://www.linkedin.com/in/suman-midda-39388b148/"
       years: "2024–"
-      email: ""
+      email: "me24d300@smail.iitm.ac.in"
       program: "Ph.D., Mechanical Engineering"
       interests: []
       projects: []
