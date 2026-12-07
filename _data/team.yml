@@ -84,16 +84,16 @@
       co_advisor: "Aritra Pal"
       pub_name: "S. Shafi"
     - name: "Asmita Chakraborty"
-      short_bio: "Member of the Distributed Intelligence & Robotics Lab."
+      short_bio: "Direct Ph.D. scholar researching bio-inspired swarm robotics: mathematical modelling of collective flocking, swarm fragmentation and regrouping."
       bio: ""
-      photo: ""
-      linkedin: ""
-      years: ""
-      email: ""
-      program: "Ph.D., Mechanical Engineering"
-      interests: []
+      photo: "/assets/img/team/asmita-chakraborty.jpg"
+      linkedin: "https://www.linkedin.com/in/asmitachakraborty"
+      years: "2026–"
+      email: "me26d406@smail.iitm.ac.in"
+      program: "Direct Ph.D. (M.S. + Ph.D.), Mechanical Engineering"
+      interests: ["Swarm robotics", "Bio-inspired control", "Collective flocking", "Swarm fragmentation and regrouping", "Mathematical modelling"]
       projects: []
-      themes: []
+      themes: [networks]
       pub_name: ""
 
 - group: "M.S. by Research"
