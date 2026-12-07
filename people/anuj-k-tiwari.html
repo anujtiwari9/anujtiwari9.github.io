@@ -1,0 +1,164 @@
+---
+layout: g
+title: "Anuj K. Tiwari"
+permalink: /people/anuj-k-tiwari/
+description: "Dr Anuj K. Tiwari, Assistant Professor of Mechanical Engineering at IIT Madras and principal investigator of the DIRo Lab."
+---
+{% comment %}Professor page. Contact details, career, grants and collaborations come from _data/profile.yml; papers and patents from _data/publications.yml; students from _data/team.yml; teaching and talks from _data/teaching.yml and _data/talks.yml.{% endcomment %}
+{%- assign p = site.data.profile -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign journals = pubs | where: "type", "journal" -%}
+{%- assign confs = pubs | where: "type", "conference" -%}
+{%- assign patents = pubs | where: "type", "patent" -%}
+{%- assign granted = 0 -%}{%- for pt in patents -%}{%- if pt.venue contains "granted" -%}{%- assign granted = granted | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign students = 0 -%}{%- for g in site.data.team -%}{%- if g.group != "Alumni" -%}{%- assign students = students | plus: g.members.size -%}{%- endif -%}{%- endfor -%}
+
+<div class="pi-hero-wrap">
+<nav class="g-in pp-crumb" aria-label="Breadcrumb"><a href="{{ '/people/' | relative_url }}">People</a> <span aria-hidden="true">/</span> <span>{{ p.name }}</span></nav>
+<section class="g-in pi-hero">
+  <div class="pi-intro">
+    <span class="h-label pi-rise">Principal investigator · {{ p.lab_short }}</span>
+    <div class="pi-name pi-rise" style="--d:.08s">
+      <h1>Dr {{ p.name }}</h1>
+      <p class="pi-post">{{ p.title }}, {{ p.department }}<br>{{ p.institute }}</p>
+      <p class="pi-chair">{{ p.chair }}</p>
+    </div>
+    <p class="pi-lede pi-rise" style="--d:.16s">{{ p.lede }}</p>
+    <dl class="pi-facts pi-rise" style="--d:.24s">
+      <div><dt>Office</dt><dd>{{ p.office }}</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:{{ p.email }}">{{ p.email }}</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:{{ p.phone | remove: ' ' }}">{{ p.phone }}</a></dd></div>
+    </dl>
+    <div class="pi-cta pi-rise" style="--d:.32s">
+      <a class="g-btn g-btn-primary" href="{{ '/cv/' | relative_url }}">View CV</a>
+      <a class="g-btn g-btn-line" href="{{ '/contact/' | relative_url }}">Contact</a>
+      {% if p.links.linkedin != "" or p.links.google_scholar != "" %}<span class="pi-sep" aria-hidden="true"></span>{% endif %}
+      {% if p.links.linkedin != "" %}<a class="pi-icon" href="{{ p.links.linkedin }}" target="_blank" rel="noopener" aria-label="{{ p.name }} on LinkedIn" title="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>{% endif %}
+      {% if p.links.google_scholar != "" %}<a class="pi-icon" href="{{ p.links.google_scholar }}" target="_blank" rel="noopener" aria-label="{{ p.name }} on Google Scholar" title="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9.5l4 2.4V17c2 2.3 4.3 3.5 7 3.5s5-1.2 7-3.5v-5.1l2-1.2V16h2V9.5L12 3zm0 2.3 7.4 4.2L12 13.8 4.6 9.5 12 5.3zM7 13.1l5 2.9 5-2.9v3.2c-1.5 1.5-3.2 2.2-5 2.2s-3.5-.7-5-2.2v-3.2z"/></svg></a>{% endif %}
+    </div>
+  </div>
+  <figure class="pi-photo pi-rise" style="--d:.12s">
+    <div class="pi-photo-box">
+      <span class="pi-sk pi-sk-t" aria-hidden="true"></span><span class="pi-sk pi-sk-b" aria-hidden="true"></span>
+      <span class="pi-sk pi-sk-l" aria-hidden="true"></span><span class="pi-sk pi-sk-r" aria-hidden="true"></span>
+      <span class="pi-dim" aria-hidden="true"></span>
+      <span class="pi-circ" aria-hidden="true"></span>
+      <div class="pi-photo-frame"><img src="{{ p.page_photo | default: p.photo | relative_url }}" alt="Dr {{ p.name }}" width="960" height="1200"></div>
+    </div>
+    <figcaption><img src="{{ '/assets/img/iitm-crest.png' | relative_url }}" alt="" width="28" height="28">IIT Madras, Chennai</figcaption>
+  </figure>
+</section>
+</div>
+
+<section class="g-in pi-stats-wrap">
+  <div class="pi-stats">
+    <div class="pi-stat"><b>{{ journals.size }}</b><span>Journal papers, including PNAS and IEEE Transactions</span></div>
+    <div class="pi-stat"><b>{{ confs.size }}</b><span>Refereed conference papers</span></div>
+    <div class="pi-stat"><b>{{ patents.size }}</b><span>Patents, {{ granted }} granted</span></div>
+    <div class="pi-stat"><b>{{ students }}</b><span>Current Ph.D. and M.S. students</span></div>
+  </div>
+</section>
+
+{% include g-pixels.html tone="band" seed=4 %}
+<section class="pi-band">
+  <span class="g-grid-lines" aria-hidden="true"><span class="g-dots pi-band-dots"></span></span>
+  <div class="g-in pi-band-in">
+    <h2><span aria-hidden="true">+</span>Research</h2>
+    <div class="pi-res">
+      <p class="pi-res-lead">Prof. Tiwari’s research is in the control of networked dynamical systems and its application to multi-robot systems, autonomous vehicles and robot-assisted manufacturing. His group develops decentralized control and learning methods for teams of agents that act on local information under communication delays, and validates them on robotic hardware.</p>
+      <p>His doctoral research at the University of Washington introduced delayed self-reinforcement, a decentralized method that improves the speed and cohesion of transitions in networks subject to delays. The method is covered by a granted US patent and has been applied to flexible-object transport by robot teams, connected vehicle platoons and information propagation in swarms. As a postdoctoral scholar at the Boeing Advanced Research Center, he worked on cooperative robot arms for forming uncured aerospace composite structures. As a research intern at Mitsubishi Electric Research Laboratories, he developed models of driver behavior from crowdsourced connected-vehicle data.</p>
+      <p>At IIT Madras, the lab’s current work covers learning and control for contact-rich manipulation, robot-assisted incremental forming, task allocation for warehouse robot fleets, and safe reinforcement learning for autonomous driving and legged robots. The research is funded by the Anusandhan National Research Foundation, the Indian Space Research Organisation and the IIT Tirupati Technology Innovation Hub.</p>
+    </div>
+    <div class="pi-hl">
+      <div><span class="k">Networked control</span><h3>Delayed self-reinforcement</h3><p>Decentralized control for rapid, cohesive transitions in networks under delay.</p><span class="r">US 11435742 B2 · IEEE Trans. Automatic Control, 2022</span></div>
+      <div><span class="k">Swarm networks</span><h3>Low-distortion information propagation</h3><p>Propagation of information through swarms with suppression of sensing noise.</p><span class="r">Proceedings of the National Academy of Sciences, 2023</span></div>
+      <div><span class="k">Manufacturing</span><h3>Robot-assisted incremental forming</h3><p>Preform design for multi-stage forming of sheet-metal parts with industrial robots.</p><span class="r">Int. Journal of Material Forming, 2025 · Indian Patent IN 581507</span></div>
+    </div>
+  </div>
+  {% include g-pixels.html tone="page" seed=6 %}
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-head"><div><h2>Career</h2><p>Education, research positions and academic appointments.</p></div></div>
+  <div class="pi-time">
+    <span class="pi-time-line" aria-hidden="true"></span>
+    {% for c in p.career %}
+    <div class="pi-node{% if forloop.last %} now{% endif %}"><span class="pi-logo{% if c.fill %} fill{% endif %}"><img src="{{ c.logo | relative_url }}" alt="" width="60" height="60"></span><time>{{ c.years }}</time><b>{{ c.role }}</b><span>{{ c.place }}</span></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-head"><div><h2>Grants and collaborations</h2><p>Funded research and industry collaborations led by Prof. Tiwari.</p></div></div>
+  <div class="pi-grants">
+    {% for gr in p.grants %}
+    <article class="pi-grant{% if forloop.first %} lead{% endif %}"><span class="pi-grant-logo"><img src="{{ gr.logo | relative_url }}" alt="" width="52" height="52"></span><span class="j">{{ gr.funder }} · {{ gr.years }}</span><h3>{{ gr.title }}</h3><p>{{ gr.body }}</p></article>
+    {% endfor %}
+  </div>
+  {% for co in p.collaborations %}
+  <div class="pi-collab">
+    <span class="pi-collab-logo"><img src="{{ co.logo | relative_url }}" alt="{{ co.partner }}"></span>
+    <div><span class="j">Industry collaboration · {{ co.partner }}</span><b>{{ co.title }}</b><p>{{ co.text }}</p></div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-head"><div><h2>Selected publications</h2></div><a class="h-pill" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">›</span></a></div>
+  <div class="pi-pubs">
+    {% assign shown = 0 %}
+    {% for pb in journals %}{% if pb.featured and shown < 4 %}{% assign shown = shown | plus: 1 %}
+    {% if pb.doi %}{% capture href %}https://doi.org/{{ pb.doi }}{% endcapture %}{% else %}{% assign href = pb.link | default: '/publications/' | relative_url %}{% endif %}
+    <a class="pi-pub" href="{{ href }}"{% if pb.doi or pb.link %} target="_blank" rel="noopener"{% endif %}><span class="y">{{ pb.year }}</span><span class="t">{{ pb.title }}</span><span class="v">{{ pb.venue }}</span><span class="go" aria-hidden="true">↗</span></a>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-head"><div><h2>Students</h2><p>Current Ph.D. and M.S. by Research scholars in the lab.</p></div><a class="h-pill" href="{{ '/people/' | relative_url }}">All people <span aria-hidden="true">›</span></a></div>
+  <div class="pi-team">
+    {% for g in site.data.team %}{% if g.group != "Alumni" %}{% for m in g.members %}
+    {%- assign words = m.name | split: " " -%}{%- assign slug = m.name | slugify -%}
+    <a class="pi-mem" href="{{ '/people/' | append: slug | append: '/' | relative_url }}"><span class="ph">{% if m.photo != "" %}<img src="{{ m.photo | relative_url }}" alt="" width="160" height="160" loading="lazy">{% else %}{{ words.first | slice: 0 }}{% if words.size > 1 %}{{ words.last | slice: 0 }}{% endif %}{% endif %}</span><b>{{ m.name }}</b><span>{{ g.short }}{% if m.joint_degree %}, joint with {{ m.joint_degree.name | remove: " University" }}{% endif %}</span></a>
+    {% endfor %}{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-two">
+    <div class="pi-card"><h3>Teaching</h3>
+      {% assign ta = 0 %}
+      {% for inst in site.data.teaching %}{% for c in inst.courses %}{% if c.role == "Instructor" %}
+      <div class="pi-row"><time>{{ c.term | split: " " | last }}</time><div><b>{{ c.code }} {{ c.title }}</b><span>{{ inst.institution }}{% if c.detail %} · {{ c.detail }}{% endif %}</span></div></div>
+      {% else %}{% assign ta = ta | plus: 1 %}{% endif %}{% endfor %}{% endfor %}
+      {% if ta > 0 %}<div class="pi-row"><time>2018–22</time><div><b>Teaching assistant, {{ ta }} courses</b><span>University of Washington, Seattle</span></div></div>{% endif %}
+      <a class="h-pill pi-card-more" href="{{ '/teaching/' | relative_url }}">All teaching <span aria-hidden="true">›</span></a>
+    </div>
+    <div class="pi-card"><h3>Invited talks</h3>
+      {% for t in site.data.talks limit: 3 %}
+      <div class="pi-row"><time>{{ t.year }}</time><div><b>{{ t.title }}</b><span>{{ t.venue }}</span></div></div>
+      {% endfor %}
+      <a class="h-pill pi-card-more" href="{{ '/teaching/' | relative_url }}">All talks <span aria-hidden="true">›</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="g-in pi-sec">
+  <div class="pi-head"><div><h2>Patents</h2></div></div>
+  <div class="pi-patents">
+    {% for pass in (1..2) %}{% for pt in patents %}{% if pt.venue contains "granted" %}{% assign ok = 1 %}{% else %}{% assign ok = 2 %}{% endif %}{% if ok == pass %}
+    <div class="pi-pat"><span class="s{% if ok == 1 %} ok{% endif %}">{% if ok == 1 %}Granted{% else %}Applied{% endif %}</span><b>{{ pt.title }}</b><span>{{ pt.venue | remove: " (granted)" }}</span></div>
+    {% endif %}{% endfor %}{% endfor %}
+  </div>
+</section>
+
+<section class="pi-cta-band">
+  <span class="lines" aria-hidden="true"></span>
+  <span class="o o1" aria-hidden="true"></span>
+  <span class="o o2" aria-hidden="true"></span>
+  <svg aria-hidden="true" class="pi-spark" viewBox="0 0 24 24"><path d="M12 0C12.6 7.8 16.2 11.4 24 12 16.2 12.6 12.6 16.2 12 24 11.4 16.2 7.8 12.6 0 12 7.8 11.4 11.4 7.8 12 0Z" fill="#FBF8F3"/></svg>
+  <div class="g-in pi-cta-in">
+    <div><h2><span class="pi-cta-pre">Collaborate with</span>Prof. {{ p.name }}</h2><p>Prof. Tiwari welcomes enquiries about research collaboration, sponsored projects and consultancy from industry, research organisations and faculty or researchers at other institutions.</p></div>
+    <a class="pi-mail" href="mailto:{{ p.email }}"><span class="pi-mail-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>{{ p.email }}<span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
