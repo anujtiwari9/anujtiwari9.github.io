@@ -142,7 +142,7 @@ a.h-pill:hover { border-color: var(--g-ink); }
 .p-card p, .p-alum-row p { margin: 0; font-size: 13px; line-height: 1.5; color: #5C524B; }
 .p-alum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .p-alum-row { display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; min-height: 150px; background: #F4EDE2; border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px rgba(86, 21, 34, .06), 0 10px 28px -14px rgba(86, 21, 34, .28); }
-.p-alum-ph { width: 100%; height: 100%; min-height: 150px; object-fit: cover; object-position: center top; }
+.p-alum-ph { width: 100%; height: 100%; min-height: 150px; object-fit: cover; object-position: center 20%; }
 .p-alum-ini { display: flex; align-items: center; justify-content: center; background: #E9DCC8; color: var(--g-burgundy); font-size: 28px; font-weight: 600; }
 .p-alum-txt { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; padding: 16px 18px; }
 .p-alum-meta { display: flex; align-items: center; gap: 12px; margin-top: 6px; }
@@ -235,7 +235,7 @@ a.pb-pub:hover .pb-go { background: var(--g-burgundy); border-color: var(--g-bur
 @media (max-width: 640px) {
   .p-pi-body { padding: 28px 20px; }
   .p-cards, .p-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .p-alum-row { grid-template-columns: 96px minmax(0, 1fr); }
+  .p-alum-row { grid-template-columns: 116px minmax(0, 1fr); }
   .p-alum-ph { min-height: 132px; }
   .p-join .g-in { padding-block: 56px; }
 }

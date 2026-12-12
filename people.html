@@ -82,7 +82,7 @@ description: "Faculty, students and alumni of the Distributed Intelligence & Rob
       {% for m in alumni.members %}
       {% assign words = m.name | split: " " %}{% capture ini %}{{ words.first | slice: 0 }}{% if words.size > 1 %}{{ words.last | slice: 0 }}{% endif %}{% endcapture %}
       <article class="p-alum-row">
-        {% if m.photo != "" %}<img class="p-alum-ph" src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy" width="132" height="150">{% else %}<span class="p-alum-ph p-alum-ini" aria-hidden="true">{{ ini }}</span>{% endif %}
+        {% if m.photo != "" %}<img class="p-alum-ph" src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy" width="132" height="165">{% else %}<span class="p-alum-ph p-alum-ini" aria-hidden="true">{{ ini }}</span>{% endif %}
         <div class="p-alum-txt">
           <h4>{{ m.name }}</h4>
           <p>{{ m.short_bio | default: m.bio }}</p>
