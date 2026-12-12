@@ -1,0 +1,37 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+{%- assign p = site.data.profile -%}
+# {{ p.lab_short }}: {{ p.lab_name }}, IIT Madras
+
+> {{ site.description }}
+
+The {{ p.lab_short }} is in the {{ p.department }}, {{ p.institute }} ({{ p.address }}). It is led by Dr {{ p.name }}. Contact: {{ p.email }}, {{ p.phone }}.
+
+## Research themes
+{% for r in site.data.research %}
+- [{{ r.title }}]({{ '/research/' | absolute_url }}#{{ r.id }}): {{ r.summary }}
+{%- endfor %}
+
+## Pages
+{% for item in site.data.navigation %}
+- [{{ item.title }}]({{ item.url | absolute_url }})
+{%- endfor %}
+- [Join us]({{ '/join/' | absolute_url }}): openings for Ph.D., M.S., M.Tech. and dual degree students, project students and research partners
+- [Contact]({{ '/contact/' | absolute_url }})
+- [Dr {{ p.name }}]({{ '/people/anuj-k-tiwari/' | absolute_url }}): principal investigator
+- [Curriculum vitae]({{ '/cv/' | absolute_url }})
+
+## People
+{% for g in site.data.team %}{% if g.members.size > 0 %}
+### {{ g.group }}
+{% for m in g.members %}
+- {{ m.name }}{% if m.short_bio and m.short_bio != "" %}: {{ m.short_bio | strip_html }}{% endif %}{% if m.now and m.now != "" %} (now {{ m.now }}{% if m.now_org %}, {{ m.now_org }}{% endif %}){% endif %}
+{%- endfor %}
+{% endif %}{% endfor %}
+## Optional
+- [Publications]({{ '/publications/' | absolute_url }}): {{ site.data.publications.size }} journal papers, conference papers, preprints and patents
+- [Lab LinkedIn]({{ p.links.lab_linkedin }})
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }})

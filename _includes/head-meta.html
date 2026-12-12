@@ -9,7 +9,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
   <meta name="theme-color" content="#FBF8F3">
-  <meta property="og:type" content="website">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.person or page.url == '/people/anuj-k-tiwari/' %}profile{% else %}website{% endif %}">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:title" content="{{ meta_title | escape }}">
   <meta property="og:description" content="{{ meta_desc | escape }}">
@@ -19,3 +21,16 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="DIRo Lab, Distributed Intelligence &amp; Robotics Lab, IIT Madras">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ meta_title | escape }}">
+  <meta name="twitter:description" content="{{ meta_desc | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/img/og-image.jpg' | absolute_url }}">
+  <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}">
+{%- assign pr = site.data.profile %}
+{%- capture lab_ld -%}{"@type":"ResearchOrganization","@id":"{{ '/' | absolute_url }}#lab","name":{{ pr.lab_name | jsonify }},"alternateName":{{ pr.lab_short | jsonify }},"url":"{{ '/' | absolute_url }}","logo":"{{ '/assets/img/logo-full.webp' | absolute_url }}","email":{{ pr.email | jsonify }},"telephone":{{ pr.phone | jsonify }},"address":{"@type":"PostalAddress","streetAddress":{{ pr.department | append: ", " | append: pr.institute | jsonify }},"addressLocality":"Chennai","postalCode":"600036","addressCountry":"IN"},"parentOrganization":{"@type":"CollegeOrUniversity","name":{{ pr.institute | jsonify }},"url":"https://www.iitm.ac.in"},"sameAs":[{{ pr.links.lab_linkedin | jsonify }}]}{%- endcapture %}
+{%- if page.url == "/" %}
+  <script type="application/ld+json">{"@context":"https://schema.org",{{ lab_ld | remove_first: "{" }}</script>
+{%- elsif page.url == "/people/anuj-k-tiwari/" %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ pr.name | jsonify }},"jobTitle":"Assistant Professor","email":{{ pr.email | jsonify }},"image":"{{ pr.photo | absolute_url }}","url":"{{ page.url | absolute_url }}","worksFor":{{ lab_ld }},"sameAs":[{{ pr.links.linkedin | jsonify }}]}</script>
+{%- elsif page.person %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ page.person | jsonify }},"url":"{{ page.url | absolute_url }}","affiliation":{{ lab_ld }}}</script>
+{%- endif %}
