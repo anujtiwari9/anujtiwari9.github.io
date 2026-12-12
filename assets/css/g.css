@@ -48,15 +48,39 @@ body:not(.g), body:not(.g) .intro { background: var(--g-page); }
 .g-btn-line { border: 1px solid var(--g-line-2); color: var(--g-ink) !important; font-weight: 500; padding: 0 18px; }
 .g-btn-line:hover { border-color: var(--g-ink); }
 .g-btn-glass { border: 1px solid rgba(30,25,23,.28); background: rgba(255,255,255,.35); color: var(--g-ink) !important; font-weight: 500; padding: 0 18px; }
-.g-toggle { display: none; background: none; border: 1px solid var(--g-line-2); border-radius: 8px; min-height: 40px; padding: 0 14px; font: 500 14px var(--g-font); color: var(--g-ink); cursor: pointer; }
+.g-toggle { display: none; position: relative; z-index: 2; width: 44px; height: 44px; padding: 0; align-items: center; justify-content: center; background: none; border: 0; border-radius: 10px; color: var(--g-burgundy); cursor: pointer; }
+.g-ico-close, .g-brand .g-brand-light { display: none; }
+.g-brand { position: relative; z-index: 2; }
 
+/* Phone menu (option A): a full-screen burgundy panel with large numbered links. */
 @media (max-width: 900px) {
-  .g-toggle { display: block; }
-  .g-menu { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--g-page); border-bottom: 1px solid var(--g-line); padding: 8px 20px 20px; flex-direction: column; align-items: stretch; gap: 16px; }
-  .g-menu.open { display: flex; }
-  .g-menu nav { justify-content: flex-start; }
-  .g-links { flex-direction: column; font-size: 16px; }
-  .g-links a { display: block; padding: 8px 0; }
+  .g-toggle { display: inline-flex; }
+  .g-menu { position: fixed; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 96px 20px calc(34px + env(safe-area-inset-bottom)); background: var(--g-burgundy); overflow-y: auto; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s; }
+  .g-menu.open { opacity: 1; visibility: visible; transform: none; transition: opacity .25s ease, transform .25s ease; }
+  .g-menu nav { flex: 0 0 auto; justify-content: flex-start; padding-top: 20px; }
+  .g-links { flex-direction: column; flex-wrap: nowrap; gap: 0; width: 100%; counter-reset: g-nav; font-size: 36px; }
+  .g-links li { counter-increment: g-nav; display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid rgba(251, 248, 243, .16); }
+  .g-links li:first-child { border-top: 1px solid rgba(251, 248, 243, .16); }
+  .g-links li::before { content: "0" counter(g-nav); width: 20px; flex-shrink: 0; font-size: 12px; font-weight: 600; letter-spacing: .06em; color: rgba(239, 217, 184, .75); }
+  .g-links a { flex: 1; display: flex; align-items: center; padding: 18px 0; color: var(--g-page) !important; font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+  .g-links a:hover { color: var(--g-sand) !important; }
+  .g-links a[aria-current="page"] { color: var(--g-sand) !important; font-weight: 500; }
+  .g-links a[aria-current="page"]::before { content: none; }
+  .g-links a[aria-current="page"]::after { content: ""; width: 8px; height: 8px; margin-left: auto; border-radius: 50%; background: var(--g-sand); }
+  .g-actions { margin-top: auto; padding-top: 32px; flex-direction: column; align-items: stretch; gap: 10px; }
+  .g-actions .g-btn { justify-content: center; min-height: 50px; border-radius: 10px; font-size: 15px; }
+  .g-actions .g-btn-primary { background: var(--g-page); color: var(--g-deep) !important; }
+  .g-actions .g-btn-line { border-color: rgba(251, 248, 243, .45); color: var(--g-page) !important; }
+  /* While open: the bar stays on top of the panel, with the light logo and a close button. */
+  .g-header.is-open .g-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 30; }
+  .g-header.is-open .g-brand img { display: none; }
+  .g-header.is-open .g-brand .g-brand-light { display: block; }
+  .g-header.is-open .g-toggle { color: var(--g-page); }
+  .g-header.is-open .g-ico-open { display: none; }
+  .g-header.is-open .g-ico-close { display: block; }
+  html.g-nav-open { overflow: hidden; }
+}
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) { .g-menu, .g-menu.open { transition: none; transform: none; } }
 }
 
 /* ---------- Footer ---------- */

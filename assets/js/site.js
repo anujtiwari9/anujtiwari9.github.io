@@ -1,12 +1,33 @@
-/* Mobile menu toggle. */
+/* Phone menu: full-screen panel. Locks page scroll, closes on Escape, keeps focus inside while open. */
 (function () {
   var btn = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
   if (!btn || !nav) return;
-  btn.addEventListener('click', function () {
-    var open = nav.classList.toggle('open');
+  var header = btn.closest('.g-header');
+  function setOpen(open) {
+    nav.classList.toggle('open', open);
+    if (header) header.classList.toggle('is-open', open);
+    document.documentElement.classList.toggle('g-nav-open', open);
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', function () {
+    var open = !nav.classList.contains('open');
+    setOpen(open);
+    if (open) requestAnimationFrame(function () { var first = nav.querySelector('a'); if (first) first.focus(); });
   });
+  document.addEventListener('keydown', function (e) {
+    if (!nav.classList.contains('open')) return;
+    if (e.key === 'Escape') { setOpen(false); btn.focus(); return; }
+    if (e.key !== 'Tab') return;
+    var items = [btn].concat(Array.prototype.slice.call(nav.querySelectorAll('a')));
+    var i = items.indexOf(document.activeElement);
+    if (e.shiftKey && i <= 0) { e.preventDefault(); items[items.length - 1].focus(); }
+    else if (!e.shiftKey && i === items.length - 1) { e.preventDefault(); items[0].focus(); }
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+  // ponytail: fixed 900px matches the CSS breakpoint; close if the window grows past it while open.
+  matchMedia('(min-width: 901px)').addEventListener('change', function (m) { if (m.matches) setOpen(false); });
 })();
 
 /* Scroll reveal: cards and blocks fade up as they enter the screen. Skipped for reduced motion. */
