@@ -82,13 +82,20 @@ description: "Faculty, students and alumni of the Distributed Intelligence & Rob
       {% for m in alumni.members %}
       {% assign words = m.name | split: " " %}{% capture ini %}{{ words.first | slice: 0 }}{% if words.size > 1 %}{{ words.last | slice: 0 }}{% endif %}{% endcapture %}
       <article class="p-alum-row">
-        {% if m.photo != "" %}<img class="p-alum-ini" src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy" width="56" height="56">{% else %}<span class="p-alum-ini" aria-hidden="true">{{ ini }}</span>{% endif %}
-        <div>
+        {% if m.photo != "" %}<img class="p-alum-ph" src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy" width="132" height="150">{% else %}<span class="p-alum-ph p-alum-ini" aria-hidden="true">{{ ini }}</span>{% endif %}
+        <div class="p-alum-txt">
           <h4>{{ m.name }}</h4>
           <p>{{ m.short_bio | default: m.bio }}</p>
+          {% if m.years != "" or m.linkedin != "" %}<div class="p-alum-meta">
+            {% if m.linkedin != "" %}<a class="p-li" href="{{ m.linkedin }}" target="_blank" rel="noopener" aria-label="{{ m.name }} on LinkedIn" title="LinkedIn">{{ li_icon }}</a>{% endif %}
+            {% if m.years != "" %}<span class="p-alum-yrs">{{ m.years }}</span>{% endif %}
+          </div>{% endif %}
         </div>
-        {% if m.years != "" %}<span class="p-alum-yrs">{{ m.years }}</span>{% endif %}
-        {% if m.linkedin != "" %}<a class="p-li" href="{{ m.linkedin }}" target="_blank" rel="noopener" aria-label="{{ m.name }} on LinkedIn" title="LinkedIn">{{ li_icon }}</a>{% endif %}
+        {% if m.now and m.now != "" %}<aside class="p-alum-now">
+          <span>Now at</span>
+          {% if m.now_logo and m.now_logo != "" %}<img src="{{ m.now_logo | relative_url }}" alt="{{ m.now_org }}" height="34" loading="lazy">{% else %}<b>{{ m.now_org }}</b>{% endif %}
+          <p>{{ m.now }}</p>
+        </aside>{% endif %}
       </article>
       {% endfor %}
     </div>

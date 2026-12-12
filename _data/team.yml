@@ -26,6 +26,7 @@
 #   pub_name:  their name exactly as written in _data/publications.yml authors (e.g. "S. Agarwal"); their papers are listed on their page, and the section is hidden when they have none
 # Current members each have a page at /people/<their-name>/ (a small file in the people/ folder).
 # To add someone, copy a whole "- name:" block. When someone graduates, move their block to the Alumni group.
+# Alumni can also have now: "Role", now_org: "Organisation" and now_logo: "/assets/img/partners/alumni/<org>.png" (shown in a white "Now at" panel on the card; without a logo the organisation name shows instead).
 # Each group has a "short" label used on the buttons at the top of the People page.
 
 - group: "Ph.D. Scholars"
@@ -185,6 +186,51 @@
       projects: []
       themes: []
       pub_name: ""
+    - name: "Advaith Pradeep"
+      short_bio: "Dual Degree · Accelerated multi-robot coverage control using momentum-based delayed self-reinforcement"
+      now: "Ph.D. student, Electrical and Computer Engineering"
+      now_org: "University of Miami"
+      now_logo: "/assets/img/partners/alumni/miami.png"
+      bio: ""
+      photo: "/assets/img/team/advaith-pradeep.jpg"
+      linkedin: "https://www.linkedin.com/in/advaith23"
+      years: ""
+      email: ""
+      program: ""
+      interests: []
+      projects: []
+      themes: []
+      pub_name: ""
+    - name: "Bhavnashri A"
+      short_bio: "Dual Degree · Learning from demonstration for robotic assembly tasks"
+      now: "Graduate Engineer Trainee, R&D"
+      now_org: "Atomberg Technologies"
+      now_logo: "/assets/img/partners/alumni/atomberg.png"
+      bio: ""
+      photo: "/assets/img/team/bhavnashri-a.jpg"
+      linkedin: "https://www.linkedin.com/in/bhavnashri-a-257615245"
+      years: ""
+      email: ""
+      program: ""
+      interests: []
+      projects: []
+      themes: []
+      pub_name: ""
+    - name: "Himavarshini Krishnapuram"
+      short_bio: "Dual Degree · Stable impedance learning from demonstrations and adaptation via residual reinforcement learning for contact-rich tasks"
+      now: "Software Engineer"
+      now_org: "Appian Corporation"
+      now_logo: "/assets/img/partners/alumni/appian.png"
+      bio: ""
+      photo: "/assets/img/team/himavarshini-krishnapuram.jpg"
+      linkedin: "https://www.linkedin.com/in/himavarshini-krishnapuram-59889822a/"
+      years: ""
+      email: ""
+      program: ""
+      interests: []
+      projects: []
+      themes: []
+      pub_name: ""
     - name: "Abhishek Dhalpe"
       short_bio: "Dual Degree · Formation control of multi-robot networks"
       bio: ""
@@ -211,9 +257,12 @@
       pub_name: ""
     - name: "Swapnil Mehta"
       short_bio: "Dual Degree · Precision landing of UAVs on moving platforms"
+      now: "Founder in Residence"
+      now_org: "The Residency"
+      now_logo: "/assets/img/partners/alumni/residency.png"
       bio: ""
-      photo: ""
-      linkedin: ""
+      photo: "/assets/img/team/swapnil-mehta.jpg"
+      linkedin: "https://www.linkedin.com/in/swapnil-mehta-64aa32208/"
       years: ""
       email: ""
       program: ""
