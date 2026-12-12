@@ -223,16 +223,20 @@ a.pb-pub:hover .pb-go { background: var(--g-burgundy); border-color: var(--g-bur
   .p-pi-img { min-height: 0; aspect-ratio: 4 / 3; }
   .p-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 640px) {
-  .p-pi-body { padding: 28px 20px; }
-  .p-cards, .p-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .p-alum { grid-template-columns: minmax(0, 1fr); }
-  .p-alum-row { grid-template-columns: 96px minmax(0, 1fr); }
-  .p-alum-ph { min-height: 132px; }
+/* Alumni cards: below full width the "Now at" panel moves under the card so the text keeps its room. */
+@media (max-width: 1240px) {
+  .p-alum-row { grid-template-columns: 132px minmax(0, 1fr); }
   .p-alum-now { grid-column: 1 / -1; width: auto; flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 14px; row-gap: 6px; padding: 14px 16px; }
   .p-alum-now > span { width: 100%; }
   .p-alum-now img { height: 30px; }
   .p-alum-row .p-alum-now p { flex: 1; min-width: 140px; }
+}
+@media (max-width: 900px) { .p-alum { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .p-pi-body { padding: 28px 20px; }
+  .p-cards, .p-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p-alum-row { grid-template-columns: 96px minmax(0, 1fr); }
+  .p-alum-ph { min-height: 132px; }
   .p-join .g-in { padding-block: 56px; }
 }
 
